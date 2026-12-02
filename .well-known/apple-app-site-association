@@ -1,0 +1,24 @@
+{
+ "applinks": {
+  "details": [
+   {
+    "appIDs": [
+     "F3VY6C7GKX.com.franlinde.racingvibes"
+    ],
+    "components": [
+     {
+      "/": "/sala/*"
+     },
+     {
+      "/": "/sala"
+     }
+    ],
+    "appID": "F3VY6C7GKX.com.franlinde.racingvibes",
+    "paths": [
+     "/sala/*",
+     "/sala"
+    ]
+   }
+  ]
+ }
+}

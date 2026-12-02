@@ -1,0 +1,15 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.franlinde.realkarting",
+   "sha256_cert_fingerprints": [
+    "40:CF:2B:85:9B:56:02:C5:01:2C:99:21:4A:EB:25:B2:06:98:51:58:A5:12:4E:8A:C8:10:BE:2E:F4:9F:81:0E",
+    "04:19:3A:BC:11:52:0B:F9:C9:09:7E:28:3F:7C:99:52:1C:88:93:F5:37:9B:B7:F8:82:A2:C0:FE:42:99:CE:C3"
+   ]
+  }
+ }
+]
