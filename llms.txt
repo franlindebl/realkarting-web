@@ -10,7 +10,7 @@
 - Developer: Fran Linde Blázquez, independent developer in Spain
 - Released: 2026-11-23 (version 1.3.0)
 - Online multiplayer: rooms of up to 20 players, free, no account needed
-- Circuits: 5 real karting circuits in Spain and 11 original circuits invented for the game (27 layouts in all)
+- Circuits: 6 real karting circuits in Spain and 11 original circuits invented for the game (28 layouts in all)
 
 ## Kart classes
 
@@ -74,6 +74,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Los Santos](https://realkarting.com/circuits/los-santos/): real circuit, Los Santos de la Humosa, 1046 m, 9 corners
 - [Circuito de Fuensalida](https://realkarting.com/circuits/fuensalida/): real circuit, Fuensalida, 702 m, 9 corners
 - [Circuito de San Fernando](https://realkarting.com/circuits/san-fernando/): real circuit, San Fernando de Henares, 590 m, 7 corners
+- [Circuito de Cabanillas](https://realkarting.com/circuits/cabanillas/): real circuit, Cabanillas del Campo, 708 m, 11 corners
 
 ## Original circuits (fictional, exist only in the game)
 
