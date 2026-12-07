@@ -6,9 +6,9 @@
 
 - Platforms: iPhone and iPad and Mac (Android coming soon)
 - Price: Real Karting is free to download and play, with no ads, no loot boxes and nothing to buy to win: everyone races the same kart, and the best driver wins.
-- Languages: English, Español, Français, Deutsch, Português, Italiano
+- Languages: 17 (English, Spanish, French, German, Portuguese, Italian, Turkish, Polish, Indonesian, Dutch, Vietnamese, Russian, Ukrainian, Japanese, Korean, Chinese (Simplified), Chinese (Traditional))
 - Developer: Fran Linde Blázquez, independent developer in Spain
-- Current version: 1.6.3
+- Current version: 1.6.5
 - First released: 2026-11-22
 - Career: 43 events through the six real kart classes; grids grow with the career, from 10 karts in rental to 16 in the finals (10 in Superkart); most events start from the back of the grid
 - Online multiplayer: races of up to 20 karts (12 in Superkart), the AI fills empty places; iPhone, iPad and Mac in the same rooms; free, no account needed
