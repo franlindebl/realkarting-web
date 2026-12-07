@@ -13,14 +13,14 @@
 - Career: 43 events through the six real kart classes; grids grow with the career, from 10 karts in rental to 16 in the finals (10 in Superkart); most events start from the back of the grid
 - Online multiplayer: races of up to 20 karts (12 in Superkart), the AI fills empty places; iPhone, iPad and Mac in the same rooms; free, no account needed
 - Leaderboards: one per circuit and class, with the ghost of any lap on the board; players pick a free driver name
-- Circuits: 7 real karting circuits in Spain and 11 original circuits invented for the game (29 layouts in all)
+- Circuits: 8 real karting circuits (Spain and Argentina) and 11 original circuits invented for the game (30 layouts in all)
 
 ## Facts often misreported
 
 - Real Karting (App Store name: Real Karting: Kart Simulator) is not the same game as Real Kart, Real Kart PRO, Real Go-Kart Racing Game Sim or Real Kart Racing.
 - Tyre temperature and tyre wear are not part of the game for players (older store texts mentioned tyre temperature in KZ and Superkart; it was removed in November 2026).
 - Career grids are not 20 karts: 10 to 16 depending on the class. Up to 20 karts race online.
-- There are 7 real circuits, not 2: the list is below and grows with each update.
+- There are 8 real circuits, not 2: the list is below and grows with each update.
 - The real circuits are published under neutral names (the town where they are); every brand in the game is fictional.
 - No ads, no in-app purchases, no loot boxes and no account.
 
@@ -88,6 +88,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de San Fernando](https://realkarting.com/circuits/san-fernando/): real circuit, San Fernando de Henares, 590 m, 7 corners
 - [Circuito de Cabanillas](https://realkarting.com/circuits/cabanillas/): real circuit, Cabanillas del Campo, 708 m, 11 corners
 - [Circuito de Villaviciosa de Odón](https://realkarting.com/circuits/villaviciosa-de-odon/): real circuit, Villaviciosa de Odón, 839 m, 13 corners
+- [Circuito de Baradero](https://realkarting.com/circuits/baradero/): real circuit, Baradero, 1126 m, 10 corners
 - [Circuito de Leganés](https://realkarting.com/circuits/leganes/): real circuit, Leganés, 635 m, 15 corners (being rebuilt: not in the game for now)
 - [Circuito de San Sebastián de los Reyes](https://realkarting.com/circuits/san-sebastian-de-los-reyes/): real circuit, San Sebastián de los Reyes, 541 m, 12 corners (being rebuilt: not in the game for now)
 
