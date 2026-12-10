@@ -81,8 +81,8 @@ The career follows the real kart classes, from rental karts to Superkarts:
 
 ## Real circuits
 
+- [Karting Pinto](https://realkarting.com/circuits/pinto/): real circuit, Pinto, 977 m, 10 corners
 - [Circuito de Pedrezuela](https://realkarting.com/circuits/pedrezuela/): real circuit, Pedrezuela, 646 m, 11 corners
-- [Circuito de Pinto](https://realkarting.com/circuits/pinto/): real circuit, Pinto, 977 m, 10 corners
 - [Circuito de Los Santos](https://realkarting.com/circuits/los-santos/): real circuit, Los Santos de la Humosa, 1046 m, 9 corners
 - [Circuito de Fuensalida](https://realkarting.com/circuits/fuensalida/): real circuit, Fuensalida, 702 m, 9 corners
 - [Circuito de San Fernando](https://realkarting.com/circuits/san-fernando/): real circuit, San Fernando de Henares, 590 m, 7 corners
