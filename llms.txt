@@ -59,15 +59,16 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): 3 real circuits in the game
 - [Privacy policy](https://realkarting.com/privacy.html)
 
-## Kart Classes Explained: Rental to Superkart
+## Kart Classes: Rental, Cadet, Junior, Senior, KZ, Superkart
 
-- [Kart classes](https://realkarting.com/karts/): The six kart classes of Real Karting, from rental 4T to Superkart: engine, power, gearbox and top speed, in real life and in the game.
-- [Rental kart (4T)](https://realkarting.com/karts/rental-kart/): What a rental 4-stroke kart is: engine, power, speed and who drives it, plus how the rental kart behaves in Real Karting.
-- [Cadet kart (60 cc)](https://realkarting.com/karts/cadet-kart/): What a cadet kart is: a light 60 cc two-stroke for children, with its engine, power, speed and age group, and how it drives in Real Karting.
-- [Junior kart (125 cc)](https://realkarting.com/karts/junior-kart/): What a junior kart is: a 125 cc two-stroke with no gearbox for teenagers, with typical power and speed, and how it drives in Real Karting.
-- [Senior kart (125 cc)](https://realkarting.com/karts/senior-kart/): What a senior kart is: the adult 125 cc two-stroke with no gearbox, with typical power, speed and weight, and how it drives in Real Karting.
-- [KZ kart (125 cc, six gears)](https://realkarting.com/karts/kz-kart/): What a KZ kart is: a 125 cc two-stroke with a six-speed gearbox, power, top speed and weight, and how the KZ class drives in Real Karting.
-- [Superkart (250 cc)](https://realkarting.com/karts/superkart/): What a Superkart is: a 250 cc twin-cylinder gearbox kart with full bodywork that races on big circuits, plus how it drives in Real Karting.
+- [Kart classes](https://realkarting.com/karts/): Every kart class, from rental karts of about 8-12 hp to 95-100 hp Superkarts: age, engine, power and top speed of each, and how it drives in Real Karting.
+- [Kart classes explained: from rental karts to Superkarts](https://realkarting.com/karts/kart-classes-explained/): Every kart class in one table, from rental karts (60-80 km/h) to 250 cc Superkarts (225-250 km/h): age, engine, hp, weight and gearbox.
+- [Rental kart (4T)](https://realkarting.com/karts/rental-kart/): A rental kart does about 60-80 km/h (40-50 mph) on a 270 or 390 cc Honda four-stroke of 8-12 hp. Weight, age limits, prices and how it drives in the game.
+- [Cadet kart (60 cc)](https://realkarting.com/karts/cadet-kart/): Cadet (Mini) karts are for ages 8-12: a 60 cc two-stroke of about 10 hp, 110 kg with the driver, no gears. Engines, speed, costs and the game.
+- [Junior kart (125 cc)](https://realkarting.com/karts/junior-kart/): Junior karts are for ages 12-14: a 125 cc two-stroke with no gears, 21-23 hp (Rotax, X30), 140-145 kg with the driver. Engines, licence and costs.
+- [Senior kart (125 cc)](https://realkarting.com/karts/senior-kart/): A senior kart is the adult 125 cc direct-drive kart: 30 hp in Rotax and X30 Senior, about 35 hp in OK-N, 150-155 kg with driver (FIA), from age 14.
+- [KZ kart (125 cc, six gears)](https://realkarting.com/karts/kz-kart/): A KZ kart is a 125 cc two-stroke shifter: six gears, close to 50 hp, brakes on all four wheels, 170-175 kg and up to about 160-180 km/h (100-112 mph).
+- [Superkart (250 cc)](https://realkarting.com/karts/superkart/): A superkart is a 250 cc twin-cylinder gearbox kart with about 95-100 hp, a 218 kg minimum with driver and a top speed of around 225-250 km/h (140-155 mph).
 
 ## Kart Driving Guides: Technique Explained
 
@@ -76,6 +77,16 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [How to brake in a kart](https://realkarting.com/guides/kart-braking-technique/): Braking in a kart explained: rear-only brakes versus KZ front brakes, threshold and trail braking, locking the rear and braking a rental kart.
 - [How to drive a kart in the rain](https://realkarting.com/guides/driving-kart-in-the-rain/): Driving a kart in the rain: leave the rubbered-in line, smooth inputs, avoid kerbs and painted lines, see through the spray and brake earlier.
 - [Race starts and overtaking in karting](https://realkarting.com/guides/karting-race-starts-overtaking/): Race starts and overtaking in karting: rolling and standing starts, surviving the first corner, slipstream, setting up a pass and defending fairly.
+
+## Kart Racing Game: Devices, Controls and Online Play
+
+- [Kart racing game](https://realkarting.com/play/): Real Karting is a free kart racing game. Where it runs, how to drive it with the phone as a steering wheel, a controller or a keyboard, and online races.
+- [A kart racing game for iPhone and iPad](https://realkarting.com/play/kart-racing-game-iphone/): Real Karting is a free kart racing game for iPhone and iPad: turn the phone like a steering wheel, race real circuits and go online. No ads, iOS 15+.
+- [A kart racing game for Mac: keyboard, controller or steering wheel](https://realkarting.com/play/kart-racing-game-mac/): Real Karting is a free kart racing simulator for Mac: drive with the keyboard, a controller or a USB wheel and race online with iPhone and iPad players.
+- [A kart racing game where your phone is the steering wheel](https://realkarting.com/play/phone-steering-wheel-racing-game/): Your phone as a kart's steering wheel: view from the seat, level horizon, pedals under your thumbs, kerbs you feel. Real Karting: free on iPhone and iPad.
+- [Online multiplayer kart racing with friends](https://realkarting.com/play/online-multiplayer-kart-racing/): Free online kart racing on iPhone, iPad and Mac: quick races, rooms with invite links, joining mid-race, real contacts and AI filling the grid. No account.
+- [A free kart racing game with no ads and nothing to buy](https://realkarting.com/play/free-kart-racing-game-no-ads/): Real Karting is free, with no ads, no in-app purchases, no loot boxes and no account. The career, quick races and time trials play offline.
+- [The best kart racing games for mobile: arcade or simulator?](https://realkarting.com/play/best-kart-racing-games-mobile/): Seven kart racing games for phones compared: arcade or simulator, price model, ads, online and controls, and which one suits each kind of player.
 
 ## About and news
 
