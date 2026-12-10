@@ -69,14 +69,25 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Senior kart (125 cc)](https://realkarting.com/karts/senior-kart/): A senior kart is the adult 125 cc direct-drive kart: 30 hp in Rotax and X30 Senior, about 35 hp in OK-N, 150-155 kg with driver (FIA), from age 14.
 - [KZ kart (125 cc, six gears)](https://realkarting.com/karts/kz-kart/): A KZ kart is a 125 cc two-stroke shifter: six gears, close to 50 hp, brakes on all four wheels, 170-175 kg and up to about 160-180 km/h (100-112 mph).
 - [Superkart (250 cc)](https://realkarting.com/karts/superkart/): A superkart is a 250 cc twin-cylinder gearbox kart with about 95-100 hp, a 218 kg minimum with driver and a top speed of around 225-250 km/h (140-155 mph).
+- [OK and OK-N karts: the FIA's direct-drive family](https://realkarting.com/karts/ok-and-ok-n-karts/): OK and OK-N are the FIA's 125 cc direct-drive classes: no clutch, push start, 150-155 kg with driver, OK-N about 35 hp. OK-Junior, ages and series.
+- [Rotax Max karts: from Micro MAX to DD2](https://realkarting.com/karts/rotax-max-karts/): The Rotax 125 MAX evo family: Micro 9.5 hp, Mini 13, Junior 23, Senior 30 and the two-speed DD2 34 hp. Ages, weights, sealed engines, Grand Finals.
+- [IAME X30 karts: X30 Junior, X30 Senior and the IAME ladder](https://realkarting.com/karts/iame-x30-karts/): IAME X30: a 125 cc direct-drive kart engine with clutch and starter, 21 hp in X30 Junior and 30 hp in X30 Senior. Weights, ages, series, X30 vs Rotax.
+- [Mini 60 kart engines: the 60 cc two-stroke and the alternatives](https://realkarting.com/karts/mini-60-karts/): Children's kart engines compared: Mini ROK 10 hp, IAME Mini Swift about 10 hp, Rotax Micro 9.5 hp and Mini 13 hp, Honda 4-strokes 4.8-5.8 hp.
+- [KZ vs KZ2: what changes between the two shifter karts](https://realkarting.com/karts/kz-vs-kz2-shifter-karts/): KZ and KZ2 share one 125 cc six-speed engine of close to 50 hp. KZ has free chassis and brakes (170 kg), KZ2 homologated ones (175 kg). Plus the Rotax DD2.
+- [Karting ages and licences: what age can you start?](https://realkarting.com/karts/karting-age-classes-licences/): Kart racing starts at 6 in some countries and at 8 in Mini; Junior 12-14, Senior from 14, KZ from 15. Ages by federation and the licence you need.
+- [How much does karting cost?](https://realkarting.com/karts/how-much-does-karting-cost/): Karting costs, rough 2026 examples: €12-26 a 10-minute rental session, £5,400-7,900 a new race kart (UK), £65-195 a club race, about €20,000+ a season.
 
 ## Kart Driving Guides: Technique Explained
 
 - [Driving guides](https://realkarting.com/guides/): Practical kart driving guides: braking, racing line, overtaking and more, written for Real Karting drivers.
-- [The racing line in karting: how to take a corner](https://realkarting.com/guides/karting-racing-line/): The karting racing line explained: braking point, turn-in, apex and exit, late apex, hairpins, fast corners and linking corners. Practise it in the game.
-- [How to brake in a kart](https://realkarting.com/guides/kart-braking-technique/): Braking in a kart explained: rear-only brakes versus KZ front brakes, threshold and trail braking, locking the rear and braking a rental kart.
-- [How to drive a kart in the rain](https://realkarting.com/guides/driving-kart-in-the-rain/): Driving a kart in the rain: leave the rubbered-in line, smooth inputs, avoid kerbs and painted lines, see through the spray and brake earlier.
-- [Race starts and overtaking in karting](https://realkarting.com/guides/karting-race-starts-overtaking/): Race starts and overtaking in karting: rolling and standing starts, surviving the first corner, slipstream, setting up a pass and defending fairly.
+- [The racing line in karting: how to take every corner](https://realkarting.com/guides/karting-racing-line/): The karting racing line in four points: brake straight, turn in once, late apex, run out wide. Hairpins, chicanes, linked corners, rental vs fast karts.
+- [How to brake in a kart](https://realkarting.com/guides/kart-braking-technique/): Most karts brake only at the rear: brake hard in a straight line, release smoothly, don't lock the rear. Threshold and trail braking, rental karts, KZ.
+- [How to drive a kart in the rain](https://realkarting.com/guides/driving-kart-in-the-rain/): Karting in the rain: leave the rubbered-in line, brake earlier and gentler, squeeze the throttle, take care on kerbs, see through spray and dress for it.
+- [Race starts and overtaking in karting](https://realkarting.com/guides/karting-race-starts-overtaking/): Karting starts (rolling for direct-drive karts, standing for gearbox karts), the first corner, where and how to pass, defending fairly and blue flags.
+- [First time go karting: tips for beginners](https://realkarting.com/guides/first-time-go-karting-tips/): Going karting for the first time? What happens on the day, what to wear, how to sit and brake, the track rules, age and height limits and what it costs.
+- [How to go faster in a rental kart](https://realkarting.com/guides/how-to-go-faster-rental-kart/): Rental kart tips that cut lap times: keep momentum, brake in a straight line, stop sliding, lines for heavy karts, seating, kart choice and racecraft.
+- [Karting flags and what they mean](https://realkarting.com/guides/karting-flags-meaning/): Every karting flag and what the driver must do: yellow, red, blue, white, black, chequered and more (FIA and Spain), and how rental tracks differ.
+- [Karting glossary](https://realkarting.com/guides/karting-glossary/): Karting terms explained in a line or two: apex, turn-in, trail braking, understeer, direct drive, gearing, caster, rolling start, parc fermé and more.
 
 ## Kart Racing Game: Devices, Controls and Online Play
 
