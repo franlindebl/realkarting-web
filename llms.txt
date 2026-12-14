@@ -120,6 +120,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Río Cuarto (Córdoba, Argentina), 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, El Vendrell (Tarragona, Spain), 1269 m, 14 corners
 - [Circuito de Chiva](https://realkarting.com/circuits/chiva/): real circuit, Chiva (Valencia, Spain), 1427 m, 14 corners
+- [Circuit de Salbris](https://realkarting.com/circuits/salbris/): real circuit, Salbris (Loir-et-Cher, France), 1465 m, 13 corners (test mode only)
 - [Le Mans](https://realkarting.com/circuits/le-mans/): real circuit, Le Mans (Sarthe, France), 1377 m, 14 corners (test mode only)
 - [Aunay-les-Bois · Essay](https://realkarting.com/circuits/essay/): real circuit, Aunay-les-Bois (Orne, France), 1208 m, 10 corners (test mode only)
 - [Circuito de Leganés](https://realkarting.com/circuits/leganes/): real circuit, Leganés (Madrid, Spain), 635 m, 15 corners (test mode only)
