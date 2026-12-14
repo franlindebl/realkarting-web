@@ -11,12 +11,20 @@
      },
      {
       "/": "/sala"
+     },
+     {
+      "/": "/liga/*"
+     },
+     {
+      "/": "/liga"
      }
     ],
     "appID": "F3VY6C7GKX.com.franlinde.racingvibes",
     "paths": [
      "/sala/*",
-     "/sala"
+     "/sala",
+     "/liga/*",
+     "/liga"
     ]
    }
   ]
