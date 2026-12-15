@@ -17,6 +17,12 @@
      },
      {
       "/": "/liga"
+     },
+     {
+      "/": "/piloto/*"
+     },
+     {
+      "/": "/piloto"
      }
     ],
     "appID": "F3VY6C7GKX.com.franlinde.racingvibes",
@@ -24,7 +30,9 @@
      "/sala/*",
      "/sala",
      "/liga/*",
-     "/liga"
+     "/liga",
+     "/piloto/*",
+     "/piloto"
     ]
    }
   ]
