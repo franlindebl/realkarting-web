@@ -58,6 +58,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 10 · Under construction 2
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 5 · Under construction 2 (Madrid, Spain)
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 3
+- [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 0 · In testing 1
 - [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 0 · In testing 4
 - [Kart circuits in France](https://realkarting.com/circuits/france/): Available 0 · Coming soon 3
 - [Kart tracks in Colombia](https://realkarting.com/circuits/colombia/): Available 0 · In testing 3
@@ -124,6 +125,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
 - [Circuito de Chiva](https://realkarting.com/circuits/chiva/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1427 m, 14 corners
+- [Circuito de Mooresville](https://realkarting.com/circuits/mooresville/): real circuit, United States > North Carolina > Mooresville, 1205 m, 11 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de São Paulo](https://realkarting.com/circuits/sao-paulo/): real circuit, Brazil > State of São Paulo > São Paulo, 1034 m, 10 corners — This circuit requires version 1.6.14 or later with test mode enabled.
 - [Circuito de Amozoc](https://realkarting.com/circuits/amozoc/): real circuit, Mexico > Puebla > Amozoc, 1340 m, 12 corners — This circuit requires version 1.6.14 or later with test mode enabled.
 - [Circuito de Birigui](https://realkarting.com/circuits/birigui/): real circuit, Brazil > São Paulo > Birigui, 1209 m, 10 corners — This circuit requires version 1.6.14 or later with test mode enabled.
