@@ -59,8 +59,8 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 5 · Under construction 2 (Madrid, Spain)
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 3
 - [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 0 · In testing 4
-- [Kart circuits in France](https://realkarting.com/circuits/france/): Available 0 · In testing 3
-- [Kart tracks in Colombia](https://realkarting.com/circuits/colombia/): Available 0 · In testing 3
+- [Kart circuits in France](https://realkarting.com/circuits/france/): Available 0 · Coming soon 3
+- [Kart tracks in Colombia](https://realkarting.com/circuits/colombia/): Available 0 · In development 3
 - [Kart circuits in Brazil](https://realkarting.com/circuits/brazil/): Available 0 · In testing 3
 - [Privacy policy](https://realkarting.com/privacy.html)
 
@@ -124,21 +124,21 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
 - [Circuito de Chiva](https://realkarting.com/circuits/chiva/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1427 m, 14 corners
-- [Circuito de São Paulo](https://realkarting.com/circuits/sao-paulo/): real circuit, Brazil > São Paulo > São Paulo > São Paulo, 1034 m, 10 corners (test mode only)
-- [Circuito de Amozoc](https://realkarting.com/circuits/amozoc/): real circuit, Mexico > Puebla > Amozoc, 1340 m, 12 corners (test mode only)
-- [Circuito de Birigui](https://realkarting.com/circuits/birigui/): real circuit, Brazil > São Paulo > São Paulo > Birigui, 1209 m, 10 corners (test mode only)
-- [Circuito de Zapopan](https://realkarting.com/circuits/zapopan/): real circuit, Mexico > Jalisco > Zapopan, 1126 m, 10 corners (test mode only)
-- [Circuito de Cotia](https://realkarting.com/circuits/cotia/): real circuit, Brazil > São Paulo > São Paulo > Cotia, 1029 m, 12 corners (test mode only)
-- [Circuito de Huixquilucan](https://realkarting.com/circuits/huixquilucan/): real circuit, Mexico > Estado de México > Huixquilucan, 1318 m, 14 corners (test mode only)
-- [Circuito de Tocancipá](https://realkarting.com/circuits/tocancipa/): real circuit, Colombia > Cundinamarca > Cundinamarca > Tocancipá, 1010 m, 12 corners (test mode only)
-- [Circuito de Villavicencio](https://realkarting.com/circuits/lagunaviva/): real circuit, Colombia > Meta > Meta > Villavicencio, 1016 m, 14 corners (test mode only)
-- [Circuito de Chachagüí](https://realkarting.com/circuits/chachagui/): real circuit, Colombia > Nariño > Nariño > Chachagüí, 1002 m, 11 corners (test mode only)
-- [Circuito de Jilotzingo](https://realkarting.com/circuits/jilotzingo/): real circuit, Mexico > Estado de México > Jilotzingo, 1272 m, 11 corners (test mode only)
-- [Circuit de Salbris](https://realkarting.com/circuits/salbris/): real circuit, France > Centre-Val de Loire > Loir-et-Cher > Salbris, 1465 m, 13 corners (test mode only)
-- [Le Mans](https://realkarting.com/circuits/le-mans/): real circuit, France > Pays de la Loire > Sarthe > Le Mans, 1377 m, 14 corners (test mode only)
-- [Aunay-les-Bois · Essay](https://realkarting.com/circuits/essay/): real circuit, France > Normandy > Orne > Aunay-les-Bois, 1208 m, 10 corners (test mode only)
-- [Circuito de Leganés](https://realkarting.com/circuits/leganes/): real circuit, Spain > Community of Madrid > Madrid > Leganés, 635 m, 15 corners (under construction)
-- [Circuito de San Sebastián de los Reyes](https://realkarting.com/circuits/san-sebastian-de-los-reyes/): real circuit, Spain > Community of Madrid > Madrid > San Sebastián de los Reyes, 541 m, 12 corners (under construction)
+- [Circuito de São Paulo](https://realkarting.com/circuits/sao-paulo/): real circuit, Brazil > State of São Paulo > São Paulo, 1034 m, 10 corners — This circuit requires version 1.6.14 or later with test mode enabled.
+- [Circuito de Amozoc](https://realkarting.com/circuits/amozoc/): real circuit, Mexico > Puebla > Amozoc, 1340 m, 12 corners — This circuit requires version 1.6.14 or later with test mode enabled.
+- [Circuito de Birigui](https://realkarting.com/circuits/birigui/): real circuit, Brazil > São Paulo > Birigui, 1209 m, 10 corners — This circuit requires version 1.6.14 or later with test mode enabled.
+- [Circuito de Zapopan](https://realkarting.com/circuits/zapopan/): real circuit, Mexico > Jalisco > Zapopan, 1126 m, 10 corners — This circuit requires version 1.6.14 or later with test mode enabled.
+- [Circuito de Cotia](https://realkarting.com/circuits/cotia/): real circuit, Brazil > São Paulo > Cotia, 1029 m, 12 corners — This circuit requires version 1.6.14 or later with test mode enabled.
+- [Circuito de Huixquilucan](https://realkarting.com/circuits/huixquilucan/): real circuit, Mexico > Estado de México > Huixquilucan, 1318 m, 14 corners — This circuit requires version 1.6.14 or later with test mode enabled.
+- [Circuito de Tocancipá](https://realkarting.com/circuits/tocancipa/): real circuit, Colombia > Cundinamarca > Tocancipá, 1010 m, 12 corners — This circuit is being prepared and is not yet available in the game.
+- [Circuito de Villavicencio](https://realkarting.com/circuits/lagunaviva/): real circuit, Colombia > Meta > Villavicencio, 1016 m, 14 corners — This circuit is being prepared and is not yet available in the game.
+- [Circuito de Chachagüí](https://realkarting.com/circuits/chachagui/): real circuit, Colombia > Nariño > Chachagüí, 1002 m, 11 corners — This circuit is being prepared and is not yet available in the game.
+- [Circuito de Jilotzingo](https://realkarting.com/circuits/jilotzingo/): real circuit, Mexico > Estado de México > Jilotzingo, 1272 m, 11 corners — This circuit requires version 1.6.14 or later with test mode enabled.
+- [Circuit de Salbris](https://realkarting.com/circuits/salbris/): real circuit, France > Centre-Val de Loire > Loir-et-Cher > Salbris, 1465 m, 13 corners — You can race here from version 1.6.14 onwards.
+- [Le Mans](https://realkarting.com/circuits/le-mans/): real circuit, France > Pays de la Loire > Sarthe > Le Mans, 1377 m, 14 corners — You can race here from version 1.6.14 onwards.
+- [Aunay-les-Bois · Essay](https://realkarting.com/circuits/essay/): real circuit, France > Normandy > Orne > Aunay-les-Bois, 1208 m, 10 corners — You can race here from version 1.6.14 onwards.
+- [Circuito de Leganés](https://realkarting.com/circuits/leganes/): real circuit, Spain > Community of Madrid > Madrid > Leganés, 635 m, 15 corners — We are rebuilding this circuit so that races run clean. It is out of the game for now and will be back as soon as it is ready.
+- [Circuito de San Sebastián de los Reyes](https://realkarting.com/circuits/san-sebastian-de-los-reyes/): real circuit, Spain > Community of Madrid > Madrid > San Sebastián de los Reyes, 541 m, 12 corners — We are rebuilding this circuit so that races run clean. It is out of the game for now and will be back as soon as it is ready.
 
 ## Original circuits (fictional, exist only in the game)
 
