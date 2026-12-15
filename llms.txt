@@ -58,7 +58,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 10 · Under construction 2
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 5 · Under construction 2 (Madrid, Spain)
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 3
-- [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 0 · In testing 1
+- [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 0 · In testing 2
 - [Kart circuits in France](https://realkarting.com/circuits/france/): Available 0 · In testing 3
 - [Kart tracks in Colombia](https://realkarting.com/circuits/colombia/): Available 0 · In testing 1
 - [Privacy policy](https://realkarting.com/privacy.html)
@@ -123,6 +123,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
 - [Circuito de Chiva](https://realkarting.com/circuits/chiva/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1427 m, 14 corners
+- [Circuito de Huixquilucan](https://realkarting.com/circuits/huixquilucan/): real circuit, Mexico > Estado de México > Huixquilucan, 1318 m, 14 corners (test mode only)
 - [Circuito de Tocancipá](https://realkarting.com/circuits/tocancipa/): real circuit, Colombia > Cundinamarca > Cundinamarca > Tocancipá, 1010 m, 12 corners (test mode only)
 - [Circuito de Jilotzingo](https://realkarting.com/circuits/jilotzingo/): real circuit, Mexico > Estado de México > Jilotzingo, 1272 m, 11 corners (test mode only)
 - [Circuit de Salbris](https://realkarting.com/circuits/salbris/): real circuit, France > Centre-Val de Loire > Loir-et-Cher > Salbris, 1465 m, 13 corners (test mode only)
