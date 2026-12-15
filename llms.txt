@@ -65,6 +65,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart tracks in Colombia](https://realkarting.com/circuits/colombia/): Available 0 · In testing 3
 - [Kart circuits in Brazil](https://realkarting.com/circuits/brazil/): Available 0 · In testing 3
 - [Privacy policy](https://realkarting.com/privacy.html)
+- [Community rules](https://realkarting.com/rules.html): what driver and league names may not contain, fair play, reporting and blocking
 
 ## Kart Classes: Rental, Cadet, Junior, Senior, KZ, Superkart
 
