@@ -58,7 +58,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 10 · Under construction 2
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 5 · Under construction 2 (Madrid, Spain)
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 3
-- [Kart tracks in Italy](https://realkarting.com/circuits/italy/): Available 0 · In testing 1
+- [Kart tracks in Italy](https://realkarting.com/circuits/italy/): Available 0 · In testing 2
 - [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 0 · In testing 2
 - [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 0 · In testing 4
 - [Kart circuits in France](https://realkarting.com/circuits/france/): Available 0 · Coming soon 3
@@ -127,6 +127,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
 - [Circuito de Chiva](https://realkarting.com/circuits/chiva/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1427 m, 14 corners
+- [Circuito de Lonato](https://realkarting.com/circuits/lonato/): real circuit, Italy > Lombardy > Brescia > Lonato del Garda, 1175 m, 12 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de Cervia](https://realkarting.com/circuits/cervia/): real circuit, Italy > Emilia-Romagna > Ravenna > Cervia, 919 m, 12 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de Orlando](https://realkarting.com/circuits/orlando/): real circuit, United States > Florida > Orlando, 1165 m, 14 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de Mooresville](https://realkarting.com/circuits/mooresville/): real circuit, United States > North Carolina > Mooresville, 1205 m, 11 corners — This circuit requires version 1.6.13 or later with test mode enabled.
