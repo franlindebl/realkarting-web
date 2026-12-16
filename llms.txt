@@ -4,14 +4,14 @@
 
 ## About
 
-- Platforms: iPhone and iPad and Mac (Android coming soon)
+- Platforms: iPhone, iPad, Mac and Android
 - Price: Real Karting is free to download and play, with no ads, no loot boxes and nothing to buy to win: everyone races the same kart, and the best driver wins.
 - Languages: 17 (English, Spanish, French, German, Portuguese, Italian, Turkish, Polish, Indonesian, Dutch, Vietnamese, Russian, Ukrainian, Japanese, Korean, Chinese (Simplified), Chinese (Traditional))
 - Developer: Fran Linde Blázquez, independent developer in Spain
 - Current version: 1.6.13
 - First released: 2026-11-22
 - Career: 43 events through the six real kart classes; grids grow with the career, from 10 karts in rental to 16 in the finals (10 in Superkart); most events start from the back of the grid
-- Online multiplayer: races of up to 20 karts (12 in Superkart), the AI fills empty places; iPhone, iPad and Mac in the same rooms; free, no account needed
+- Online multiplayer: races of up to 20 karts (12 in Superkart), the AI fills empty places; iPhone, iPad, Mac and Android in the same rooms; free, no account needed
 - Leaderboards: one per circuit and class, with the ghost of any lap on the board; players pick a free driver name
 - Circuits: 13 real karting circuits (Spain and Argentina) and 11 original circuits invented for the game (35 layouts in all)
 
@@ -102,6 +102,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart racing game](https://realkarting.com/play/): Real Karting is a free kart racing game. Where it runs, how to drive it with the phone as a steering wheel, a controller or a keyboard, and online races.
 - [A kart racing game for iPhone and iPad](https://realkarting.com/play/kart-racing-game-iphone/): Real Karting is a free kart racing game for iPhone and iPad: turn the phone like a steering wheel, race real circuits and go online. No ads, iOS 15+.
 - [A kart racing game for Mac: keyboard, controller or steering wheel](https://realkarting.com/play/kart-racing-game-mac/): Real Karting is a free kart racing simulator for Mac: drive with the keyboard, a controller or a USB wheel and race online with iPhone and iPad players.
+- [A kart racing game for Android](https://realkarting.com/play/kart-racing-game-android/): Real Karting is a free kart racing simulator for Android on Google Play: turn your phone like a steering wheel, race real circuits and online. No ads.
 - [A kart racing game where your phone is the steering wheel](https://realkarting.com/play/phone-steering-wheel-racing-game/): Your phone as a kart's steering wheel: view from the seat, level horizon, pedals under your thumbs, kerbs you feel. Real Karting: free on iPhone and iPad.
 - [Online multiplayer kart racing with friends](https://realkarting.com/play/online-multiplayer-kart-racing/): Free online kart racing on iPhone, iPad and Mac: quick races, rooms with invite links, joining mid-race, real contacts and AI filling the grid. No account.
 - [A free kart racing game with no ads and nothing to buy](https://realkarting.com/play/free-kart-racing-game-no-ads/): Real Karting is free, with no ads, no in-app purchases, no loot boxes and no account. The career, quick races and time trials play offline.
@@ -173,5 +174,6 @@ Every page also exists in Español (under https://realkarting.com/es/), Françai
 ## Links
 
 - [App Store](https://apps.apple.com/app/id6831921280)
+- [Google Play](https://play.google.com/store/apps/details?id=com.franlinde.realkarting)
 - [YouTube channel (onboard laps)](https://www.youtube.com/@RealKarting)
 - [Sitemap](https://realkarting.com/sitemap.xml)
