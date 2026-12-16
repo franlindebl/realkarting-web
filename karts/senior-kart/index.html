@@ -86,6 +86,7 @@
     <h2 class="h2" id="cta-h">Helmet on. <em>The grid is waiting.</em></h2>
     <p class="lead">Download Real Karting and turn your phone into a steering wheel.</p>
     <div class="stores" data-section="karts"><a class="badge" href="https://apps.apple.com/app/id6831921280?pt=128592245&amp;ct=web-en&amp;mt=8" rel="noopener" data-store="ios"><img src="../../assets/badges/download-on-the-app-store-en-us.svg" alt="Download on the App Store" width="156" height="52"></a><a class="badge" href="https://play.google.com/store/apps/details?id=com.franlinde.realkarting&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dkarts" rel="noopener" data-store="android"><img src="../../assets/badges/get-it-on-google-play-en-us.png" alt="Get it on Google Play" width="175" height="52"></a><a class="badge" href="https://apps.apple.com/app/id6831921280?pt=128592245&amp;ct=web-en-mac&amp;mt=12" rel="noopener" data-store="mac"><img src="../../assets/badges/download-on-the-mac-app-store-en-us.svg" alt="Download on the Mac App Store" width="203" height="52"></a></div><p class="stores-note">Free on iPhone, iPad, Mac and Android.</p>
+    
   </div>
 </section>
 </main>
@@ -104,7 +105,7 @@
       <ul>
         <li><a href="../../">Real Karting</a></li>
         <li><a href="../../circuits/">Circuits</a></li>
-        <li><a href="../../karts/">Kart classes</a></li><li><a href="../../guides/">Driving guides</a></li><li><a href="../../play/">Kart racing game</a></li><li><a href="../../about/">About and press kit</a></li><li><a href="../../news/">What&#x27;s new</a></li>
+        <li><a href="../../karts/">Kart classes</a></li><li><a href="../../guides/">Driving guides</a></li><li><a href="../../play/">Kart racing game</a></li><li><a href="../../about/">About and press kit</a></li><li><a href="../../news/">What&#x27;s new</a></li><li><a href="../../weekly-challenge/">Weekly challenge</a></li><li><a href="../../karting-calculators/">Karting calculators</a></li>
         <li><a href="https://www.youtube.com/@RealKarting" rel="noopener">YouTube</a></li>
         <li><a href="../../#support">Support</a></li>
         <li><a href="../../privacy.html">Privacy policy</a></li>
@@ -125,6 +126,7 @@
   <img alt="">
   <p></p>
 </dialog>
+
 <script>(function () {
 var d = document, root = d.documentElement;
 function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
@@ -205,8 +207,15 @@ es.forEach(function (e) { if (e.isIntersecting) { var q = v.play(); if (q && q.c
 }).observe(v);
 }
 if (v && !reduce && !save) {
-if (d.readyState === 'complete') setTimeout(startVideo, 400);
-else window.addEventListener('load', function () { setTimeout(startVideo, 400); });
+function whenVisible() {
+if (!window.IntersectionObserver) return startVideo();
+var videoView = new IntersectionObserver(function (entries) {
+if (entries[0].isIntersecting) { videoView.disconnect(); startVideo(); }
+});
+videoView.observe(v);
+}
+if (d.readyState === 'complete') setTimeout(whenVisible, 400);
+else window.addEventListener('load', function () { setTimeout(whenVisible, 400); });
 }
 var lb = d.getElementById('lb'), items = [].slice.call(d.querySelectorAll('.gallery button')), cur = 0;
 if (lb && lb.showModal && items.length) {

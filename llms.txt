@@ -96,6 +96,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [How to go faster in a rental kart](https://realkarting.com/guides/how-to-go-faster-rental-kart/): Rental kart tips that cut lap times: keep momentum, brake in a straight line, stop sliding, lines for heavy karts, seating, kart choice and racecraft.
 - [Karting flags and what they mean](https://realkarting.com/guides/karting-flags-meaning/): Every karting flag and what the driver must do: yellow, red, blue, white, black, chequered and more (FIA and Spain), and how rental tracks differ.
 - [Karting glossary](https://realkarting.com/guides/karting-glossary/): Karting terms explained in a line or two: apex, turn-in, trail braking, understeer, direct drive, gearing, caster, rolling start, parc fermé and more.
+- [How to learn a kart track before you visit](https://realkarting.com/guides/learn-kart-track-before-visit/): Explore a circuit in Real Karting before a rental kart session.
 
 ## Kart Racing Game: Devices, Controls and Online Play
 
@@ -107,6 +108,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Online multiplayer kart racing with friends](https://realkarting.com/play/online-multiplayer-kart-racing/): Free online kart racing on iPhone, iPad and Mac: quick races, rooms with invite links, joining mid-race, real contacts and AI filling the grid. No account.
 - [A free kart racing game with no ads and nothing to buy](https://realkarting.com/play/free-kart-racing-game-no-ads/): Play Real Karting free with no ads, in-app purchases or account. The career, quick races and time trials work offline.
 - [The best kart racing games for mobile: arcade or simulator?](https://realkarting.com/play/best-kart-racing-games-mobile/): Seven kart racing games for phones compared: arcade or simulator, price model, ads, online and controls, and which one suits each kind of player.
+- [Kart racing without a connection](https://realkarting.com/play/play-kart-racing-offline/): What works offline in Real Karting and what to download before disconnecting.
 
 ## About and news
 
@@ -173,6 +175,8 @@ Every page also exists in Español (under https://realkarting.com/es/), Françai
 
 ## Links
 
+- [Weekly challenge](https://realkarting.com/weekly-challenge/)
+- [Karting calculators](https://realkarting.com/karting-calculators/)
 - [App Store](https://apps.apple.com/app/id6831921280)
 - [Google Play](https://play.google.com/store/apps/details?id=com.franlinde.realkarting)
 - [YouTube channel (onboard laps)](https://www.youtube.com/@RealKarting)
