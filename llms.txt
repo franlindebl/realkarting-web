@@ -13,14 +13,14 @@
 - Career: 43 events through the six real kart classes; grids grow with the career, from 10 karts in rental to 16 in the finals (10 in Superkart); most events start from the back of the grid
 - Online multiplayer: races of up to 20 karts (12 in Superkart), the AI fills empty places; iPhone, iPad, Mac and Android in the same rooms; free, no account needed
 - Leaderboards: one per circuit and class, with the ghost of any lap on the board; players pick a free driver name
-- Circuits: 14 real karting circuits (Italy, Spain and Argentina) and 11 original circuits invented for the game (36 layouts in all)
+- Circuits: 15 real karting circuits (Italy, Spain and Argentina) and 11 original circuits invented for the game (37 layouts in all)
 
 ## Facts often misreported
 
 - Real Karting (App Store name: Real Karting: Kart Simulator) is not the same game as Real Kart, Real Kart PRO, Real Go-Kart Racing Game Sim or Real Kart Racing.
 - Tyre temperature and tyre wear are not part of the game for players (older store texts mentioned tyre temperature in KZ and Superkart; it was removed in November 2026).
 - Career grids are not 20 karts: 10 to 16 depending on the class. Up to 20 karts race online.
-- There are 14 real circuits, not 2: the list is below and grows with each update.
+- There are 15 real circuits, not 2: the list is below and grows with each update.
 - Real circuits use neutral names until the venue authorises its own name; every brand in the game is fictional.
 - No ads, no in-app purchases, no loot boxes and no account.
 
@@ -55,7 +55,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Real Karting home (Italiano)](https://realkarting.com/it/)
 - [Circuits index](https://realkarting.com/circuits/)
 - [Original circuits](https://realkarting.com/circuits/originals/): 11 original circuits, 22 layouts
-- [Kart tracks in Italy](https://realkarting.com/circuits/italy/): Available 1 · In testing 3
+- [Kart tracks in Italy](https://realkarting.com/circuits/italy/): Available 2 · In testing 2
 - [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 10 · Under construction 2
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 5 · Under construction 2 (Madrid, Spain)
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 3
@@ -118,6 +118,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 ## Real circuits
 
 - [Circuito de Muro Leccese](https://realkarting.com/circuits/muro-leccese/): real circuit, Italy > Apulia > Lecce > Muro Leccese, 1227 m, 12 corners
+- [Circuito de Cervia](https://realkarting.com/circuits/cervia/): real circuit, Italy > Emilia-Romagna > Ravenna > Cervia, 919 m, 12 corners
 - [Karting Pinto](https://realkarting.com/circuits/karting-pinto/): real circuit, Spain > Community of Madrid > Madrid > Pinto, 977 m, 10 corners
 - [Karting Cabanillas](https://realkarting.com/circuits/karting-cabanillas/): real circuit, Spain > Castile-La Mancha > Guadalajara > Cabanillas del Campo, 708 m, 11 corners
 - [Circuito de Pedrezuela](https://realkarting.com/circuits/pedrezuela/): real circuit, Spain > Community of Madrid > Madrid > Pedrezuela, 646 m, 11 corners
@@ -139,7 +140,6 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de New Castle](https://realkarting.com/circuits/new-castle/): real circuit, United States > Indiana > New Castle, 1680 m, 18 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de Dawsonville](https://realkarting.com/circuits/dawsonville/): real circuit, United States > Georgia > Dawsonville, 1254 m, 9 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de Lonato](https://realkarting.com/circuits/lonato/): real circuit, Italy > Lombardy > Brescia > Lonato del Garda, 1175 m, 12 corners — This circuit requires version 1.6.13 or later with test mode enabled.
-- [Circuito de Cervia](https://realkarting.com/circuits/cervia/): real circuit, Italy > Emilia-Romagna > Ravenna > Cervia, 919 m, 12 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de Orlando](https://realkarting.com/circuits/orlando/): real circuit, United States > Florida > Orlando, 1165 m, 14 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de Mooresville](https://realkarting.com/circuits/mooresville/): real circuit, United States > North Carolina > Mooresville, 1205 m, 11 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de São Paulo](https://realkarting.com/circuits/sao-paulo/): real circuit, Brazil > State of São Paulo > São Paulo, 1034 m, 10 corners — This circuit requires version 1.6.14 or later with test mode enabled.
