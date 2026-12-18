@@ -122,7 +122,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Cervia](https://realkarting.com/circuits/cervia/): real circuit, Italy > Emilia-Romagna > Ravenna > Cervia, 919 m, 12 corners
 - [Karting Pinto](https://realkarting.com/circuits/karting-pinto/): real circuit, Spain > Community of Madrid > Madrid > Pinto, 977 m, 10 corners
 - [Karting Cabanillas](https://realkarting.com/circuits/karting-cabanillas/): real circuit, Spain > Castile-La Mancha > Guadalajara > Cabanillas del Campo, 708 m, 11 corners
-- [Circuito de Pedrezuela](https://realkarting.com/circuits/pedrezuela/): real circuit, Spain > Community of Madrid > Madrid > Pedrezuela, 646 m, 11 corners
+- [Karting Ángel Burgueño (Clásico)](https://realkarting.com/circuits/karting-angel-burgueno-clasico/): real circuit, Spain > Community of Madrid > Madrid > Pedrezuela, 646 m, 11 corners
 - [Circuito de Los Santos](https://realkarting.com/circuits/los-santos/): real circuit, Spain > Community of Madrid > Madrid > Los Santos de la Humosa, 1046 m, 9 corners
 - [Circuito de Fuensalida](https://realkarting.com/circuits/fuensalida/): real circuit, Spain > Castile-La Mancha > Toledo > Fuensalida, 702 m, 9 corners
 - [Henakart](https://realkarting.com/circuits/henakart/): real circuit, Spain > Community of Madrid > Madrid > San Fernando de Henares, 590 m, 7 corners
