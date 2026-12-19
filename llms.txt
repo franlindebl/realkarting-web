@@ -56,7 +56,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuits index](https://realkarting.com/circuits/)
 - [Original circuits](https://realkarting.com/circuits/originals/): 11 original circuits, 22 layouts
 - [Kart tracks in Italy](https://realkarting.com/circuits/italy/): Available 3 · In testing 2
-- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 10 · Under construction 2
+- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 10 · Coming soon 1 · Under construction 2
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 5 · Under construction 2 (Madrid, Spain)
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 3
 - [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 0 · In testing 8
@@ -133,6 +133,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
 - [Circuito de Chiva](https://realkarting.com/circuits/chiva/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1427 m, 14 corners
+- [Circuito de La Higuera](https://realkarting.com/circuits/la-higuera/): real circuit, Spain > Castile and León > Segovia > Espirdo, 1139 m, 14 corners — You can race here from version 1.6.16 onwards.
 - [Circuito de Sonoma](https://realkarting.com/circuits/sonoma/): real circuit, United States > California > Sonoma, 1100 m, 10 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de Homestead](https://realkarting.com/circuits/homestead/): real circuit, United States > Florida > Homestead, 1082 m, 12 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de Rioveggio](https://realkarting.com/circuits/rioveggio/): real circuit, Italy > Emilia-Romagna > Bologna > Rioveggio, 825 m, 10 corners — This circuit requires version 1.6.13 or later with test mode enabled.
