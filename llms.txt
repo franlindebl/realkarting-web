@@ -134,13 +134,13 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
 - [Circuito de Chiva](https://realkarting.com/circuits/chiva/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1427 m, 14 corners
 - [Circuito de La Higuera](https://realkarting.com/circuits/la-higuera/): real circuit, Spain > Castile and León > Segovia > Espirdo, 1139 m, 14 corners — You can race here from version 1.6.16 onwards.
-- [Circuito de Sonoma](https://realkarting.com/circuits/sonoma/): real circuit, United States > California > Sonoma, 1097 m, 10 corners — You can race here from version 1.6.16 onwards.
-- [Circuito de Homestead](https://realkarting.com/circuits/homestead/): real circuit, United States > Florida > Homestead, 1087 m, 12 corners — You can race here from version 1.6.16 onwards.
+- [Circuito de Sonoma](https://realkarting.com/circuits/sonoma/): real circuit, United States > California > Sonoma, 1097 m, 10 corners — You can race here from version 1.6.17 onwards.
+- [Circuito de Homestead](https://realkarting.com/circuits/homestead/): real circuit, United States > Florida > Homestead, 1087 m, 12 corners — You can race here from version 1.6.17 onwards.
 - [Circuito de Rioveggio](https://realkarting.com/circuits/rioveggio/): real circuit, Italy > Emilia-Romagna > Bologna > Rioveggio, 825 m, 10 corners — This circuit requires version 1.6.13 or later with test mode enabled.
-- [Circuito de Batavia](https://realkarting.com/circuits/batavia/): real circuit, United States > Ohio > Batavia, 1325 m, 16 corners — You can race here from version 1.6.16 onwards.
-- [Circuito de New Caney](https://realkarting.com/circuits/new-caney/): real circuit, United States > Texas > New Caney, 1243 m, 15 corners — You can race here from version 1.6.16 onwards.
+- [Circuito de Batavia](https://realkarting.com/circuits/batavia/): real circuit, United States > Ohio > Batavia, 1325 m, 16 corners — You can race here from version 1.6.17 onwards.
+- [Circuito de New Caney](https://realkarting.com/circuits/new-caney/): real circuit, United States > Texas > New Caney, 1243 m, 15 corners — You can race here from version 1.6.17 onwards.
 - [Circuito de New Castle](https://realkarting.com/circuits/new-castle/): real circuit, United States > Indiana > New Castle, 1680 m, 18 corners — This circuit requires version 1.6.13 or later with test mode enabled.
-- [Circuito de Dawsonville](https://realkarting.com/circuits/dawsonville/): real circuit, United States > Georgia > Dawsonville, 1258 m, 10 corners — You can race here from version 1.6.16 onwards.
+- [Circuito de Dawsonville](https://realkarting.com/circuits/dawsonville/): real circuit, United States > Georgia > Dawsonville, 1258 m, 10 corners — You can race here from version 1.6.17 onwards.
 - [Circuito de Lonato](https://realkarting.com/circuits/lonato/): real circuit, Italy > Lombardy > Brescia > Lonato del Garda, 1175 m, 12 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de Orlando](https://realkarting.com/circuits/orlando/): real circuit, United States > Florida > Orlando, 1165 m, 14 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de Mooresville](https://realkarting.com/circuits/mooresville/): real circuit, United States > North Carolina > Mooresville, 1205 m, 11 corners — This circuit requires version 1.6.13 or later with test mode enabled.
