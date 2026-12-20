@@ -124,7 +124,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Karting Cabanillas](https://realkarting.com/circuits/karting-cabanillas/): real circuit, Spain > Castile-La Mancha > Guadalajara > Cabanillas del Campo, 708 m, 11 corners
 - [Karting Ángel Burgueño (Clásico)](https://realkarting.com/circuits/karting-angel-burgueno-clasico/): real circuit, Spain > Community of Madrid > Madrid > Pedrezuela, 646 m, 11 corners
 - [Circuito de Los Santos](https://realkarting.com/circuits/los-santos/): real circuit, Spain > Community of Madrid > Madrid > Los Santos de la Humosa, 1046 m, 9 corners
-- [Ariza Racing Circuit](https://realkarting.com/circuits/ariza-racing-circuit/): real circuit, Spain > Castile-La Mancha > Toledo > Fuensalida, 702 m, 9 corners
+- [Circuito de Fuensalida](https://realkarting.com/circuits/fuensalida/): real circuit, Spain > Castile-La Mancha > Toledo > Fuensalida, 702 m, 9 corners
 - [Henakart](https://realkarting.com/circuits/henakart/): real circuit, Spain > Community of Madrid > Madrid > San Fernando de Henares, 590 m, 7 corners
 - [Circuito de Villaviciosa de Odón](https://realkarting.com/circuits/villaviciosa-de-odon/): real circuit, Spain > Community of Madrid > Madrid > Villaviciosa de Odón, 839 m, 13 corners
 - [Circuito de Tías](https://realkarting.com/circuits/tias/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 1095 m, 12 corners
@@ -142,7 +142,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de New Castle](https://realkarting.com/circuits/new-castle/): real circuit, United States > Indiana > New Castle, 1674 m, 18 corners — You can race here from version 1.6.17 onwards.
 - [Circuito de Dawsonville](https://realkarting.com/circuits/dawsonville/): real circuit, United States > Georgia > Dawsonville, 1258 m, 10 corners — You can race here from version 1.6.17 onwards.
 - [Circuito de Lonato](https://realkarting.com/circuits/lonato/): real circuit, Italy > Lombardy > Brescia > Lonato del Garda, 1175 m, 12 corners — This circuit requires version 1.6.13 or later with test mode enabled.
-- [Circuito de Orlando](https://realkarting.com/circuits/orlando/): real circuit, United States > Florida > Orlando, 1165 m, 14 corners — This circuit requires version 1.6.13 or later with test mode enabled.
+- [Circuito de Orlando](https://realkarting.com/circuits/orlando/): real circuit, United States > Florida > Orlando, 1164 m, 14 corners — This circuit requires version 1.6.13 or later with test mode enabled.
 - [Circuito de Mooresville](https://realkarting.com/circuits/mooresville/): real circuit, United States > North Carolina > Mooresville, 1205 m, 11 corners — You can race here from version 1.6.17 onwards.
 - [Circuito de São Paulo](https://realkarting.com/circuits/sao-paulo/): real circuit, Brazil > State of São Paulo > São Paulo, 1034 m, 10 corners — This circuit requires version 1.6.14 or later with test mode enabled.
 - [Circuito de Amozoc](https://realkarting.com/circuits/amozoc/): real circuit, Mexico > Puebla > Amozoc, 1340 m, 12 corners — This circuit requires version 1.6.14 or later with test mode enabled.
