@@ -8,19 +8,19 @@
 - Price: Real Karting is free to download and play, with no ads, no loot boxes and nothing to buy to win: everyone races the same kart, and the best driver wins.
 - Languages: 17 (English, Spanish, French, German, Portuguese, Italian, Turkish, Polish, Indonesian, Dutch, Vietnamese, Russian, Ukrainian, Japanese, Korean, Chinese (Simplified), Chinese (Traditional))
 - Developer: Fran Linde Blázquez, independent developer in Spain
-- Current version: 1.6.13
+- Current version: 1.6.18
 - First released: 2026-11-22
 - Career: 43 events through the six real kart classes; grids grow with the career, from 10 karts in rental to 16 in the finals (10 in Superkart); most events start from the back of the grid
 - Online multiplayer: races of up to 20 karts (12 in Superkart), the AI fills empty places; iPhone, iPad, Mac and Android in the same rooms; free, no account needed
 - Leaderboards: one per circuit and class, with the ghost of any lap on the board; players pick a free driver name
-- Circuits: 16 real karting circuits (Italy, Spain and Argentina) and 11 original circuits invented for the game (38 layouts in all)
+- Circuits: 40 real karting circuits (Italy, United States, Mexico, France, Spain, Argentina, Colombia and Brazil) and 11 original circuits invented for the game (62 layouts in all)
 
 ## Facts often misreported
 
 - Real Karting (App Store name: Real Karting: Kart Simulator) is not the same game as Real Kart, Real Kart PRO, Real Go-Kart Racing Game Sim or Real Kart Racing.
 - Tyre temperature and tyre wear are not part of the game for players (older store texts mentioned tyre temperature in KZ and Superkart; it was removed in November 2026).
 - Career grids are not 20 karts: 10 to 16 depending on the class. Up to 20 karts race online.
-- There are 16 real circuits, not 2: the list is below and grows with each update.
+- There are 40 real circuits, not 2: the list is below and grows with each update.
 - Real circuits use neutral names until the venue authorises its own name; every brand in the game is fictional.
 - No ads, no in-app purchases, no loot boxes and no account.
 
@@ -55,15 +55,15 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Real Karting home (Italiano)](https://realkarting.com/it/)
 - [Circuits index](https://realkarting.com/circuits/)
 - [Original circuits](https://realkarting.com/circuits/originals/): 11 original circuits, 22 layouts
-- [Kart tracks in Italy](https://realkarting.com/circuits/italy/): Available 3 · Coming soon 3
-- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 10 · Coming soon 1 · Under construction 2
+- [Kart tracks in Italy](https://realkarting.com/circuits/italy/): Available 6
+- [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 8
+- [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 4
+- [Kart circuits in France](https://realkarting.com/circuits/france/): Available 3
+- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 11 · Under construction 2
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 5 · Under construction 2 (Madrid, Spain)
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 3
-- [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 0 · Coming soon 8
-- [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 0 · Coming soon 4
-- [Kart circuits in France](https://realkarting.com/circuits/france/): Available 0 · Coming soon 3
-- [Kart tracks in Colombia](https://realkarting.com/circuits/colombia/): Available 0 · Coming soon 3
-- [Kart circuits in Brazil](https://realkarting.com/circuits/brazil/): Available 0 · In testing 1 · Coming soon 2
+- [Kart tracks in Colombia](https://realkarting.com/circuits/colombia/): Available 3
+- [Kart circuits in Brazil](https://realkarting.com/circuits/brazil/): Available 2 · In testing 1
 - [Privacy policy](https://realkarting.com/privacy.html)
 - [Community rules](https://realkarting.com/rules.html): what driver and league names may not contain, fair play, reporting and blocking
 
@@ -117,9 +117,33 @@ The career follows the real kart classes, from rental karts to Superkarts:
 
 ## Real circuits
 
+- [Circuito de Cremona](https://realkarting.com/circuits/cremona/): real circuit, Italy > Lombardy > Cremona > San Martino del Lago, 1218 m, 13 corners
+- [Circuito de La Higuera](https://realkarting.com/circuits/la-higuera/): real circuit, Spain > Castile and León > Segovia > Espirdo, 1139 m, 14 corners
 - [Circuito de Castrezzato](https://realkarting.com/circuits/castrezzato/): real circuit, Italy > Lombardy > Brescia > Castrezzato, 1296 m, 13 corners
 - [Circuito de Muro Leccese](https://realkarting.com/circuits/muro-leccese/): real circuit, Italy > Apulia > Lecce > Muro Leccese, 1227 m, 12 corners
+- [Circuito de Sonoma](https://realkarting.com/circuits/sonoma/): real circuit, United States > California > Sonoma, 1097 m, 10 corners
+- [Circuito de Homestead](https://realkarting.com/circuits/homestead/): real circuit, United States > Florida > Homestead, 1087 m, 12 corners
+- [Circuito de Rioveggio](https://realkarting.com/circuits/rioveggio/): real circuit, Italy > Emilia-Romagna > Bologna > Rioveggio, 826 m, 10 corners
+- [Circuito de Batavia](https://realkarting.com/circuits/batavia/): real circuit, United States > Ohio > Batavia, 1325 m, 16 corners
+- [Circuito de New Caney](https://realkarting.com/circuits/new-caney/): real circuit, United States > Texas > New Caney, 1243 m, 15 corners
+- [Circuito de New Castle](https://realkarting.com/circuits/new-castle/): real circuit, United States > Indiana > New Castle, 1674 m, 18 corners
+- [Circuito de Dawsonville](https://realkarting.com/circuits/dawsonville/): real circuit, United States > Georgia > Dawsonville, 1258 m, 10 corners
+- [Circuito de Lonato](https://realkarting.com/circuits/lonato/): real circuit, Italy > Lombardy > Brescia > Lonato del Garda, 1175 m, 12 corners
 - [Circuito de Cervia](https://realkarting.com/circuits/cervia/): real circuit, Italy > Emilia-Romagna > Ravenna > Cervia, 919 m, 12 corners
+- [Circuito de Orlando](https://realkarting.com/circuits/orlando/): real circuit, United States > Florida > Orlando, 1164 m, 14 corners
+- [Circuito de Mooresville](https://realkarting.com/circuits/mooresville/): real circuit, United States > North Carolina > Mooresville, 1205 m, 11 corners
+- [Circuito de Amozoc](https://realkarting.com/circuits/amozoc/): real circuit, Mexico > Puebla > Amozoc, 1412 m, 10 corners
+- [Circuito de Birigui](https://realkarting.com/circuits/birigui/): real circuit, Brazil > São Paulo > Birigui, 1209 m, 10 corners
+- [Circuito de Zapopan](https://realkarting.com/circuits/zapopan/): real circuit, Mexico > Jalisco > Zapopan, 1132 m, 12 corners
+- [Circuito de Cotia](https://realkarting.com/circuits/cotia/): real circuit, Brazil > São Paulo > Cotia, 1029 m, 12 corners
+- [Circuito de Huixquilucan](https://realkarting.com/circuits/huixquilucan/): real circuit, Mexico > Estado de México > Huixquilucan, 1317 m, 14 corners
+- [Circuito de Tocancipá](https://realkarting.com/circuits/tocancipa/): real circuit, Colombia > Cundinamarca > Tocancipá, 1016 m, 12 corners
+- [Circuito de Villavicencio](https://realkarting.com/circuits/lagunaviva/): real circuit, Colombia > Meta > Villavicencio, 1017 m, 13 corners
+- [Circuito de Chachagüí](https://realkarting.com/circuits/chachagui/): real circuit, Colombia > Nariño > Chachagüí, 1003 m, 11 corners
+- [Circuito de Jilotzingo](https://realkarting.com/circuits/jilotzingo/): real circuit, Mexico > Estado de México > Jilotzingo, 1261 m, 11 corners
+- [Circuit de Salbris](https://realkarting.com/circuits/salbris/): real circuit, France > Centre-Val de Loire > Loir-et-Cher > Salbris, 1465 m, 13 corners
+- [Le Mans](https://realkarting.com/circuits/le-mans/): real circuit, France > Pays de la Loire > Sarthe > Le Mans, 1377 m, 14 corners
+- [Aunay-les-Bois · Essay](https://realkarting.com/circuits/essay/): real circuit, France > Normandy > Orne > Aunay-les-Bois, 1208 m, 10 corners
 - [Karting Pinto](https://realkarting.com/circuits/karting-pinto/): real circuit, Spain > Community of Madrid > Madrid > Pinto, 977 m, 10 corners
 - [Karting Cabanillas](https://realkarting.com/circuits/karting-cabanillas/): real circuit, Spain > Castile-La Mancha > Guadalajara > Cabanillas del Campo, 708 m, 11 corners
 - [Karting Ángel Burgueño (Clásico)](https://realkarting.com/circuits/karting-angel-burgueno-clasico/): real circuit, Spain > Community of Madrid > Madrid > Pedrezuela, 646 m, 11 corners
@@ -133,31 +157,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
 - [Circuito de Chiva](https://realkarting.com/circuits/chiva/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1427 m, 14 corners
-- [Circuito de Cremona](https://realkarting.com/circuits/cremona/): real circuit, Italy > Lombardy > Cremona > San Martino del Lago, 1218 m, 13 corners — You can race here from version 1.6.18 onwards.
-- [Circuito de La Higuera](https://realkarting.com/circuits/la-higuera/): real circuit, Spain > Castile and León > Segovia > Espirdo, 1139 m, 14 corners — You can race here from version 1.6.16 onwards.
-- [Circuito de Sonoma](https://realkarting.com/circuits/sonoma/): real circuit, United States > California > Sonoma, 1097 m, 10 corners — You can race here from version 1.6.17 onwards.
-- [Circuito de Homestead](https://realkarting.com/circuits/homestead/): real circuit, United States > Florida > Homestead, 1087 m, 12 corners — You can race here from version 1.6.17 onwards.
-- [Circuito de Rioveggio](https://realkarting.com/circuits/rioveggio/): real circuit, Italy > Emilia-Romagna > Bologna > Rioveggio, 826 m, 10 corners — You can race here from version 1.6.18 onwards.
-- [Circuito de Batavia](https://realkarting.com/circuits/batavia/): real circuit, United States > Ohio > Batavia, 1325 m, 16 corners — You can race here from version 1.6.17 onwards.
-- [Circuito de New Caney](https://realkarting.com/circuits/new-caney/): real circuit, United States > Texas > New Caney, 1243 m, 15 corners — You can race here from version 1.6.17 onwards.
-- [Circuito de New Castle](https://realkarting.com/circuits/new-castle/): real circuit, United States > Indiana > New Castle, 1674 m, 18 corners — You can race here from version 1.6.17 onwards.
-- [Circuito de Dawsonville](https://realkarting.com/circuits/dawsonville/): real circuit, United States > Georgia > Dawsonville, 1258 m, 10 corners — You can race here from version 1.6.17 onwards.
-- [Circuito de Lonato](https://realkarting.com/circuits/lonato/): real circuit, Italy > Lombardy > Brescia > Lonato del Garda, 1175 m, 12 corners — You can race here from version 1.6.18 onwards.
-- [Circuito de Orlando](https://realkarting.com/circuits/orlando/): real circuit, United States > Florida > Orlando, 1164 m, 14 corners — You can race here from version 1.6.17 onwards.
-- [Circuito de Mooresville](https://realkarting.com/circuits/mooresville/): real circuit, United States > North Carolina > Mooresville, 1205 m, 11 corners — You can race here from version 1.6.17 onwards.
 - [Circuito de São Paulo](https://realkarting.com/circuits/sao-paulo/): real circuit, Brazil > State of São Paulo > São Paulo, 1034 m, 10 corners — This circuit requires version 1.6.14 or later with test mode enabled.
-- [Circuito de Amozoc](https://realkarting.com/circuits/amozoc/): real circuit, Mexico > Puebla > Amozoc, 1412 m, 10 corners — You can race here from version 1.6.18 onwards.
-- [Circuito de Birigui](https://realkarting.com/circuits/birigui/): real circuit, Brazil > São Paulo > Birigui, 1209 m, 10 corners — You can race here from version 1.6.14 onwards.
-- [Circuito de Zapopan](https://realkarting.com/circuits/zapopan/): real circuit, Mexico > Jalisco > Zapopan, 1132 m, 12 corners — You can race here from version 1.6.18 onwards.
-- [Circuito de Cotia](https://realkarting.com/circuits/cotia/): real circuit, Brazil > São Paulo > Cotia, 1029 m, 12 corners — You can race here from version 1.6.14 onwards.
-- [Circuito de Huixquilucan](https://realkarting.com/circuits/huixquilucan/): real circuit, Mexico > Estado de México > Huixquilucan, 1317 m, 14 corners — You can race here from version 1.6.18 onwards.
-- [Circuito de Tocancipá](https://realkarting.com/circuits/tocancipa/): real circuit, Colombia > Cundinamarca > Tocancipá, 1016 m, 12 corners — You can race here from version 1.6.18 onwards.
-- [Circuito de Villavicencio](https://realkarting.com/circuits/lagunaviva/): real circuit, Colombia > Meta > Villavicencio, 1017 m, 13 corners — You can race here from version 1.6.18 onwards.
-- [Circuito de Chachagüí](https://realkarting.com/circuits/chachagui/): real circuit, Colombia > Nariño > Chachagüí, 1003 m, 11 corners — You can race here from version 1.6.18 onwards.
-- [Circuito de Jilotzingo](https://realkarting.com/circuits/jilotzingo/): real circuit, Mexico > Estado de México > Jilotzingo, 1261 m, 11 corners — You can race here from version 1.6.18 onwards.
-- [Circuit de Salbris](https://realkarting.com/circuits/salbris/): real circuit, France > Centre-Val de Loire > Loir-et-Cher > Salbris, 1465 m, 13 corners — You can race here from version 1.6.14 onwards.
-- [Le Mans](https://realkarting.com/circuits/le-mans/): real circuit, France > Pays de la Loire > Sarthe > Le Mans, 1377 m, 14 corners — You can race here from version 1.6.14 onwards.
-- [Aunay-les-Bois · Essay](https://realkarting.com/circuits/essay/): real circuit, France > Normandy > Orne > Aunay-les-Bois, 1208 m, 10 corners — You can race here from version 1.6.14 onwards.
 - [Circuito de Leganés](https://realkarting.com/circuits/leganes/): real circuit, Spain > Community of Madrid > Madrid > Leganés, 635 m, 15 corners — We are rebuilding this circuit so that races run clean. It is out of the game for now and will be back as soon as it is ready.
 - [Circuito de San Sebastián de los Reyes](https://realkarting.com/circuits/san-sebastian-de-los-reyes/): real circuit, Spain > Community of Madrid > Madrid > San Sebastián de los Reyes, 541 m, 12 corners — We are rebuilding this circuit so that races run clean. It is out of the game for now and will be back as soon as it is ready.
 
