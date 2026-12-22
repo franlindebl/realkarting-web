@@ -138,7 +138,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Cotia](https://realkarting.com/circuits/cotia/): real circuit, Brazil > São Paulo > Cotia, 1029 m, 12 corners
 - [Circuito de Huixquilucan](https://realkarting.com/circuits/huixquilucan/): real circuit, Mexico > Estado de México > Huixquilucan, 1317 m, 14 corners
 - [Circuito de Tocancipá](https://realkarting.com/circuits/tocancipa/): real circuit, Colombia > Cundinamarca > Tocancipá, 1016 m, 12 corners
-- [Circuito de Villavicencio](https://realkarting.com/circuits/lagunaviva/): real circuit, Colombia > Meta > Villavicencio, 1017 m, 13 corners
+- [Circuito de Villavicencio](https://realkarting.com/circuits/villavicencio/): real circuit, Colombia > Meta > Villavicencio, 1017 m, 13 corners
 - [Circuito de Chachagüí](https://realkarting.com/circuits/chachagui/): real circuit, Colombia > Nariño > Chachagüí, 1003 m, 11 corners
 - [Circuito de Jilotzingo](https://realkarting.com/circuits/jilotzingo/): real circuit, Mexico > Estado de México > Jilotzingo, 1261 m, 11 corners
 - [Circuit de Salbris](https://realkarting.com/circuits/salbris/): real circuit, France > Centre-Val de Loire > Loir-et-Cher > Salbris, 1465 m, 13 corners
