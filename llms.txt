@@ -59,8 +59,8 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 8
 - [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 4
 - [Kart circuits in France](https://realkarting.com/circuits/france/): Available 3
-- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 11 · Coming soon 10 · Under construction 2
-- [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 5 · Under construction 2 (Madrid, Spain)
+- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 11 · Coming soon 12 · Under construction 1
+- [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 5 · Coming soon 2 · Under construction 1 (Madrid, Spain)
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 3
 - [Kart tracks in Colombia](https://realkarting.com/circuits/colombia/): Available 3
 - [Kart circuits in Brazil](https://realkarting.com/circuits/brazil/): Available 2 · In testing 1
@@ -157,6 +157,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
 - [Circuito de Chiva](https://realkarting.com/circuits/chiva/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1427 m, 14 corners
+- [Rivas-Vaciamadrid](https://realkarting.com/circuits/rivas-vaciamadrid/): real circuit, Spain > Community of Madrid > Madrid > Rivas-Vaciamadrid, 697 m, 15 corners — You can race here from version 1.6.20 onwards.
 - [Vic](https://realkarting.com/circuits/vic/): real circuit, Spain > Catalonia > Barcelona > Vic, 1260 m, 13 corners — You can race here from version 1.6.19 onwards.
 - [Recas](https://realkarting.com/circuits/recas/): real circuit, Spain > Castile-La Mancha > Toledo > Recas, 1235 m, 16 corners — You can race here from version 1.6.19 onwards.
 - [La Morgal](https://realkarting.com/circuits/la-morgal/): real circuit, Spain > Principality of Asturias > Asturias > La Morgal, 1385 m, 21 corners — You can race here from version 1.6.19 onwards.
@@ -169,7 +170,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Zuera](https://realkarting.com/circuits/zuera/): real circuit, Spain > Aragon > Zaragoza > Zuera, 1692 m, 12 corners — You can race here from version 1.6.19 onwards.
 - [Circuito de São Paulo](https://realkarting.com/circuits/sao-paulo/): real circuit, Brazil > State of São Paulo > São Paulo, 1034 m, 10 corners — This circuit requires version 1.6.14 or later with test mode enabled.
 - [Circuito de Leganés](https://realkarting.com/circuits/leganes/): real circuit, Spain > Community of Madrid > Madrid > Leganés, 635 m, 15 corners — We are rebuilding this circuit so that races run clean. It is out of the game for now and will be back as soon as it is ready.
-- [Circuito de San Sebastián de los Reyes](https://realkarting.com/circuits/san-sebastian-de-los-reyes/): real circuit, Spain > Community of Madrid > Madrid > San Sebastián de los Reyes, 541 m, 12 corners — We are rebuilding this circuit so that races run clean. It is out of the game for now and will be back as soon as it is ready.
+- [San Sebastián de los Reyes](https://realkarting.com/circuits/san-sebastian-de-los-reyes/): real circuit, Spain > Community of Madrid > Madrid > San Sebastián de los Reyes, 541 m, 12 corners — You can race here from version 1.6.20 onwards.
 
 ## Original circuits (fictional, exist only in the game)
 
