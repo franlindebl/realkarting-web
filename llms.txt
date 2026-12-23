@@ -59,7 +59,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 8
 - [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 4
 - [Kart circuits in France](https://realkarting.com/circuits/france/): Available 3
-- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 11 · Coming soon 4 · Under construction 2
+- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 11 · Coming soon 5 · Under construction 2
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 5 · Under construction 2 (Madrid, Spain)
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 3
 - [Kart tracks in Colombia](https://realkarting.com/circuits/colombia/): Available 3
@@ -157,6 +157,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
 - [Circuito de Chiva](https://realkarting.com/circuits/chiva/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1427 m, 14 corners
+- [Alcañiz](https://realkarting.com/circuits/alcaniz/): real circuit, Spain > Aragon > Teruel > Alcañiz, 1638 m, 10 corners — You can race here from version 1.6.19 onwards.
 - [Campillos](https://realkarting.com/circuits/campillos/): real circuit, Spain > Andalusia > Málaga > Campillos, 1570 m, 18 corners — You can race here from version 1.6.19 onwards.
 - [Tubilla del Lago](https://realkarting.com/circuits/tubilla-del-lago/): real circuit, Spain > Castile and León > Burgos > Tubilla del Lago, 1777 m, 10 corners — You can race here from version 1.6.19 onwards.
 - [Sevilla](https://realkarting.com/circuits/sevilla/): real circuit, Spain > Andalusia > Sevilla > Alcalá del Río, 1442 m, 17 corners — You can race here from version 1.6.19 onwards.
