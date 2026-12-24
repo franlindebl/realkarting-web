@@ -5,7 +5,7 @@
 ## About
 
 - Platforms: iPhone, iPad, Mac and Android
-- Price: Real Karting is free to download and play, with no ads, no loot boxes and nothing to buy to win: everyone races the same kart, and the best driver wins.
+- Price: Real Karting is free to download and play, with no ads, no loot boxes and nothing to buy to win: everyone races the same kart, and the best driver wins. Every kart is earned for free in the career, or you can buy one to drive it straight away in the other modes.
 - Languages: 17 (English, Spanish, French, German, Portuguese, Italian, Turkish, Polish, Indonesian, Dutch, Vietnamese, Russian, Ukrainian, Japanese, Korean, Chinese (Simplified), Chinese (Traditional))
 - Developer: Fran Linde Blázquez, independent developer in Spain
 - Current version: 1.6.19
@@ -22,7 +22,7 @@
 - Career grids are not 20 karts: 10 to 16 depending on the class. Up to 20 karts race online.
 - There are 53 real circuits, not 2: the list is below and grows with each update.
 - Real circuits use neutral names until the venue authorises its own name; every brand in the game is fictional.
-- No ads, no in-app purchases, no loot boxes and no account.
+- No ads, no loot boxes and no account. Optional one-time in-app purchases (since December 2026) open a kart class outside career mode; every class can also be earned for free by racing.
 
 ## Kart classes
 
@@ -66,6 +66,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart circuits in Buenos Aires](https://realkarting.com/circuits/argentina/buenos-aires/): Available 3 (Buenos Aires, Argentina)
 - [Kart tracks in Colombia](https://realkarting.com/circuits/colombia/): Available 3
 - [Kart circuits in Brazil](https://realkarting.com/circuits/brazil/): Available 2 · In testing 1
+- [Kart circuits in Portugal](https://realkarting.com/circuits/portugal/): Available 0 · Coming soon 1
 - [Privacy policy](https://realkarting.com/privacy.html)
 - [Community rules](https://realkarting.com/rules.html): what driver and league names may not contain, fair play, reporting and blocking
 
@@ -108,7 +109,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [A kart racing game for Android](https://realkarting.com/play/kart-racing-game-android/): Download Real Karting on Google Play. Race karts on real circuits, steer with your phone and play online. Android 8.0 or later, 64-bit.
 - [A kart racing game where your phone is the steering wheel](https://realkarting.com/play/phone-steering-wheel-racing-game/): Your phone as a kart's steering wheel: view from the seat, level horizon, pedals under your thumbs, kerbs you feel. Real Karting: free on iPhone and iPad.
 - [Online multiplayer kart racing with friends](https://realkarting.com/play/online-multiplayer-kart-racing/): Free online kart racing on iPhone, iPad and Mac: quick races, rooms with invite links, joining mid-race, real contacts and AI filling the grid. No account.
-- [A free kart racing game with no ads and nothing to buy](https://realkarting.com/play/free-kart-racing-game-no-ads/): Play Real Karting free with no ads, in-app purchases or account. The career, quick races and time trials work offline.
+- [A free kart racing game with no ads](https://realkarting.com/play/free-kart-racing-game-no-ads/): Play Real Karting free with no ads and no account. The career, quick races and time trials work offline.
 - [The best kart racing games for mobile: arcade or simulator?](https://realkarting.com/play/best-kart-racing-games-mobile/): Seven kart racing games for phones compared: arcade or simulator, price model, ads, online and controls, and which one suits each kind of player.
 - [Kart racing without a connection](https://realkarting.com/play/play-kart-racing-offline/): What works offline in Real Karting and what to download before disconnecting.
 
@@ -172,6 +173,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
 - [Kartódromo Lucas Guerrero](https://realkarting.com/circuits/kartodromo-lucas-guerrero/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1427 m, 14 corners
+- [Viana do Castelo](https://realkarting.com/circuits/viana-do-castelo/): real circuit, Portugal > Norte > Viana do Castelo > Viana do Castelo, 1117 m, 9 corners — You can race here from version 1.6.20 onwards.
 - [Paracuellos de Jarama](https://realkarting.com/circuits/paracuellos-de-jarama/): real circuit, Spain > Community of Madrid > Madrid > Paracuellos de Jarama, 411 m, 7 corners — You can race here from version 1.6.20 onwards.
 - [Rivas-Vaciamadrid](https://realkarting.com/circuits/rivas-vaciamadrid/): real circuit, Spain > Community of Madrid > Madrid > Rivas-Vaciamadrid, 697 m, 15 corners — You can race here from version 1.6.20 onwards.
 - [Circuito de São Paulo](https://realkarting.com/circuits/sao-paulo/): real circuit, Brazil > State of São Paulo > São Paulo, 1034 m, 10 corners — This circuit requires version 1.6.14 or later with test mode enabled.
