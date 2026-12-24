@@ -13,14 +13,14 @@
 - Career: 43 events through the six real kart classes; grids grow with the career, from 10 karts in rental to 16 in the finals (10 in Superkart); most events start from the back of the grid
 - Online multiplayer: races of up to 20 karts (12 in Superkart), the AI fills empty places; iPhone, iPad, Mac and Android in the same rooms; free, no account needed
 - Leaderboards: one per circuit and class, with the ghost of any lap on the board; players pick a free driver name
-- Circuits: 51 real karting circuits (Italy, United States, Mexico, France, Spain, Argentina, Colombia and Brazil) and 11 original circuits invented for the game (73 layouts in all)
+- Circuits: 53 real karting circuits (Italy, United States, Mexico, France, Spain, Argentina, Colombia and Brazil) and 11 original circuits invented for the game (75 layouts in all)
 
 ## Facts often misreported
 
 - Real Karting (App Store name: Real Karting: Kart Simulator) is not the same game as Real Kart, Real Kart PRO, Real Go-Kart Racing Game Sim or Real Kart Racing.
 - Tyre temperature and tyre wear are not part of the game for players (older store texts mentioned tyre temperature in KZ and Superkart; it was removed in November 2026).
 - Career grids are not 20 karts: 10 to 16 depending on the class. Up to 20 karts race online.
-- There are 51 real circuits, not 2: the list is below and grows with each update.
+- There are 53 real circuits, not 2: the list is below and grows with each update.
 - Real circuits use neutral names until the venue authorises its own name; every brand in the game is fictional.
 - No ads, no in-app purchases, no loot boxes and no account.
 
@@ -59,7 +59,8 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 8
 - [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 4
 - [Kart circuits in France](https://realkarting.com/circuits/france/): Available 3
-- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 21 · Coming soon 4
+- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 23 · Coming soon 4
+- [Karting in Las Palmas](https://realkarting.com/circuits/spain/las-palmas/): Available 3 (Las Palmas, Spain)
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 5 · Coming soon 4 (Madrid, Spain)
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 4
 - [Kart circuits in Buenos Aires](https://realkarting.com/circuits/argentina/buenos-aires/): Available 3 (Buenos Aires, Argentina)
@@ -118,6 +119,8 @@ The career follows the real kart classes, from rental karts to Superkarts:
 
 ## Real circuits
 
+- [Tías · 1 + 2](https://realkarting.com/circuits/tias-internacional/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 1794 m, 22 corners
+- [Tías · 2](https://realkarting.com/circuits/tias-2/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 702 m, 8 corners
 - [Ciudad Evita](https://realkarting.com/circuits/ciudad-evita/): real circuit, Argentina > Buenos Aires > Ciudad Evita, 1003 m, 10 corners
 - [Vic](https://realkarting.com/circuits/vic/): real circuit, Spain > Catalonia > Barcelona > Vic, 1260 m, 13 corners
 - [Recas](https://realkarting.com/circuits/recas/): real circuit, Spain > Castile-La Mancha > Toledo > Recas, 1235 m, 16 corners
@@ -163,7 +166,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Ariza Racing Circuit](https://realkarting.com/circuits/ariza-racing-circuit/): real circuit, Spain > Castile-La Mancha > Toledo > Fuensalida, 702 m, 9 corners
 - [Henakart](https://realkarting.com/circuits/henakart/): real circuit, Spain > Community of Madrid > Madrid > San Fernando de Henares, 590 m, 7 corners
 - [Circuito de Villaviciosa de Odón](https://realkarting.com/circuits/villaviciosa-de-odon/): real circuit, Spain > Community of Madrid > Madrid > Villaviciosa de Odón, 839 m, 13 corners
-- [Circuito de Tías](https://realkarting.com/circuits/tias/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 1095 m, 12 corners
+- [Tías](https://realkarting.com/circuits/tias/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 1095 m, 12 corners
 - [Circuito de Baradero](https://realkarting.com/circuits/baradero/): real circuit, Argentina > Buenos Aires > Baradero, 1126 m, 10 corners
 - [Circuito de Zárate](https://realkarting.com/circuits/zarate/): real circuit, Argentina > Buenos Aires > Zárate, 998 m, 9 corners
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
