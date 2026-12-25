@@ -134,7 +134,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Sevilla](https://realkarting.com/circuits/sevilla/): real circuit, Spain > Andalusia > Sevilla > Alcalá del Río, 1442 m, 17 corners
 - [Zuera](https://realkarting.com/circuits/zuera/): real circuit, Spain > Aragon > Zaragoza > Zuera, 1692 m, 12 corners
 - [Circuito de Cremona](https://realkarting.com/circuits/cremona/): real circuit, Italy > Lombardy > Cremona > San Martino del Lago, 1218 m, 13 corners
-- [Circuito de La Higuera](https://realkarting.com/circuits/la-higuera/): real circuit, Spain > Castile and León > Segovia > Espirdo, 1139 m, 14 corners
+- [Kartpetania](https://realkarting.com/circuits/kartpetania/): real circuit, Spain > Castile and León > Segovia > Espirdo, 1139 m, 14 corners
 - [Circuito de Castrezzato](https://realkarting.com/circuits/castrezzato/): real circuit, Italy > Lombardy > Brescia > Castrezzato, 1296 m, 13 corners
 - [Circuito de Muro Leccese](https://realkarting.com/circuits/muro-leccese/): real circuit, Italy > Apulia > Lecce > Muro Leccese, 1227 m, 12 corners
 - [Circuito de Sonoma](https://realkarting.com/circuits/sonoma/): real circuit, United States > California > Sonoma, 1097 m, 10 corners
