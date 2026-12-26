@@ -187,8 +187,8 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Chatham](https://realkarting.com/circuits/chatham/): real circuit, United Kingdom > England > Kent > Chatham, 861 m, 12 corners — You can race here from version 1.6.20 onwards.
 - [Whilton](https://realkarting.com/circuits/whilton/): real circuit, United Kingdom > England > Northamptonshire > Whilton, 1052 m, 14 corners — You can race here from version 1.6.20 onwards.
 - [Jesolo](https://realkarting.com/circuits/jesolo/): real circuit, Italy > Veneto > Venice > Jesolo, 1047 m, 13 corners — You can race here from version 1.6.20 onwards.
-- [Wackersdorf](https://realkarting.com/circuits/wackersdorf/): real circuit, Germany > Bavaria > Wackersdorf, 1196 m, 11 corners — You can race here from version 1.6.20 onwards.
-- [San Bartolomé de Tirajana](https://realkarting.com/circuits/san-bartolome-de-tirajana/): real circuit, Spain > Canary Islands > Las Palmas > San Bartolomé de Tirajana, 951 m, 15 corners — You can race here from version 1.6.20 onwards.
+- [Prokart Raceland](https://realkarting.com/circuits/prokart-raceland/): real circuit, Germany > Bavaria > Wackersdorf, 1196 m, 11 corners — You can race here from version 1.6.20 onwards.
+- [Gran Karting Club](https://realkarting.com/circuits/gran-karting-club/): real circuit, Spain > Canary Islands > Las Palmas > San Bartolomé de Tirajana, 951 m, 15 corners — You can race here from version 1.6.20 onwards.
 - [Arona](https://realkarting.com/circuits/arona/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 1205 m, 15 corners — You can race here from version 1.6.20 onwards.
 - [Arona · 2](https://realkarting.com/circuits/arona-2/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 981 m, 13 corners — You can race here from version 1.6.20 onwards.
 - [Huimilpan](https://realkarting.com/circuits/huimilpan/): real circuit, Mexico > Querétaro > Huimilpan, 1387 m, 12 corners — You can race here from version 1.6.20 onwards.
