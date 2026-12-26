@@ -55,20 +55,21 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Real Karting home (Italiano)](https://realkarting.com/it/)
 - [Circuits index](https://realkarting.com/circuits/)
 - [Original circuits](https://realkarting.com/circuits/originals/): 11 original circuits, 22 layouts
-- [Kart tracks in Italy](https://realkarting.com/circuits/italy/): Available 6 · Coming soon 1
-- [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 8 · Coming soon 1
-- [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 4 · Coming soon 2
+- [Kart tracks in Italy](https://realkarting.com/circuits/italy/): Available 6 · Coming soon 2
+- [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 8 · Coming soon 2
+- [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 4 · Coming soon 3
 - [Kart circuits in France](https://realkarting.com/circuits/france/): Available 3 · Coming soon 2
-- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 23 · Coming soon 19
-- [Karting in Las Palmas](https://realkarting.com/circuits/spain/las-palmas/): Available 3 (Las Palmas, Spain)
+- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 23 · Coming soon 22
+- [Karting in Las Palmas](https://realkarting.com/circuits/spain/las-palmas/): Available 3 · Coming soon 1 (Las Palmas, Spain)
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 5 · Coming soon 4 (Madrid, Spain)
-- [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 4 · Coming soon 1
-- [Kart circuits in Buenos Aires](https://realkarting.com/circuits/argentina/buenos-aires/): Available 3 · Coming soon 1 (Buenos Aires, Argentina)
+- [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 4 · Coming soon 3
+- [Kart circuits in Buenos Aires](https://realkarting.com/circuits/argentina/buenos-aires/): Available 3 · Coming soon 2 (Buenos Aires, Argentina)
 - [Kart tracks in Colombia](https://realkarting.com/circuits/colombia/): Available 3
 - [Kart circuits in Brazil](https://realkarting.com/circuits/brazil/): Available 2 · Coming soon 2
+- [Kart circuits in the United Kingdom](https://realkarting.com/circuits/united-kingdom/): Available 0 · Coming soon 3
 - [Kart circuits in Portugal](https://realkarting.com/circuits/portugal/): Available 0 · Coming soon 1
-- [Kart circuits in Belgium](https://realkarting.com/circuits/belgium/): Available 0 · Coming soon 1
-- [Kart circuits in Germany](https://realkarting.com/circuits/germany/): Available 0 · Coming soon 1
+- [Kart circuits in Belgium](https://realkarting.com/circuits/belgium/): Available 0 · Coming soon 2
+- [Kart circuits in Germany](https://realkarting.com/circuits/germany/): Available 0 · Coming soon 2
 - [Kart circuits in Japan](https://realkarting.com/circuits/japan/): Available 0 · Coming soon 1
 - [Kart circuits in Chile](https://realkarting.com/circuits/chile/): Available 0 · Coming soon 1
 - [Privacy policy](https://realkarting.com/privacy.html)
@@ -134,8 +135,8 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Sallent](https://realkarting.com/circuits/sallent/): real circuit, Spain > Catalonia > Barcelona > Sallent, 1080 m, 14 corners
 - [Alcañiz](https://realkarting.com/circuits/alcaniz/): real circuit, Spain > Aragon > Teruel > Alcañiz, 1638 m, 10 corners
 - [KartCenter Campillos](https://realkarting.com/circuits/kartcenter-campillos/): real circuit, Spain > Andalusia > Málaga > Campillos, 1570 m, 18 corners
-- [Tubilla del Lago](https://realkarting.com/circuits/tubilla-del-lago/): real circuit, Spain > Castile and León > Burgos > Tubilla del Lago, 1777 m, 10 corners
-- [Karting Sevilla](https://realkarting.com/circuits/karting-sevilla/): real circuit, Spain > Andalusia > Sevilla > Alcalá del Río, 1442 m, 17 corners
+- [Circuito Kotarr](https://realkarting.com/circuits/circuito-kotarr/): real circuit, Spain > Castile and León > Burgos > Tubilla del Lago, 1777 m, 10 corners
+- [Karting Sevilla](https://realkarting.com/circuits/karting-sevilla/): real circuit, Spain > Andalusia > Sevilla > Alcalá del Río, 1560 m, 17 corners
 - [Zuera](https://realkarting.com/circuits/zuera/): real circuit, Spain > Aragon > Zaragoza > Zuera, 1692 m, 12 corners
 - [Circuito de Cremona](https://realkarting.com/circuits/cremona/): real circuit, Italy > Lombardy > Cremona > San Martino del Lago, 1218 m, 13 corners
 - [Kartpetania](https://realkarting.com/circuits/kartpetania/): real circuit, Spain > Castile and León > Segovia > Espirdo, 1139 m, 14 corners
@@ -177,19 +178,32 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
 - [Kartódromo Lucas Guerrero](https://realkarting.com/circuits/kartodromo-lucas-guerrero/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1427 m, 14 corners
+- [Sunchales](https://realkarting.com/circuits/sunchales/): real circuit, Argentina > Santa Fe > Sunchales, 988 m, 9 corners — You can race here from version 1.6.20 onwards.
+- [Santiago](https://realkarting.com/circuits/santiago/): real circuit, Mexico > Nuevo León > Santiago, 1052 m, 13 corners — You can race here from version 1.6.20 onwards.
+- [Austin](https://realkarting.com/circuits/austin/): real circuit, United States > Texas > Austin, 972 m, 15 corners — You can race here from version 1.6.20 onwards.
+- [Zárate Alquiler](https://realkarting.com/circuits/zarate-alquiler/): real circuit, Argentina > Buenos Aires > Zárate, 591 m, 6 corners — You can race here from version 1.6.20 onwards.
+- [Francorchamps](https://realkarting.com/circuits/francorchamps/): real circuit, Belgium > Wallonia > Liège > Francorchamps, 1082 m, 11 corners — You can race here from version 1.6.20 onwards.
+- [Milton Keynes](https://realkarting.com/circuits/milton-keynes/): real circuit, United Kingdom > England > Buckinghamshire > Milton Keynes, 1120 m, 13 corners — You can race here from version 1.6.20 onwards.
+- [Chatham](https://realkarting.com/circuits/chatham/): real circuit, United Kingdom > England > Kent > Chatham, 861 m, 12 corners — You can race here from version 1.6.20 onwards.
+- [Whilton](https://realkarting.com/circuits/whilton/): real circuit, United Kingdom > England > Northamptonshire > Whilton, 1052 m, 14 corners — You can race here from version 1.6.20 onwards.
+- [Jesolo](https://realkarting.com/circuits/jesolo/): real circuit, Italy > Veneto > Venice > Jesolo, 1047 m, 13 corners — You can race here from version 1.6.20 onwards.
+- [Wackersdorf](https://realkarting.com/circuits/wackersdorf/): real circuit, Germany > Bavaria > Wackersdorf, 1196 m, 11 corners — You can race here from version 1.6.20 onwards.
+- [San Bartolomé de Tirajana](https://realkarting.com/circuits/san-bartolome-de-tirajana/): real circuit, Spain > Canary Islands > Las Palmas > San Bartolomé de Tirajana, 951 m, 15 corners — You can race here from version 1.6.20 onwards.
+- [Arona](https://realkarting.com/circuits/arona/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 1205 m, 15 corners — You can race here from version 1.6.20 onwards.
+- [Arona · 2](https://realkarting.com/circuits/arona-2/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 981 m, 13 corners — You can race here from version 1.6.20 onwards.
 - [Huimilpan](https://realkarting.com/circuits/huimilpan/): real circuit, Mexico > Querétaro > Huimilpan, 1387 m, 12 corners — You can race here from version 1.6.20 onwards.
 - [Cormeilles-en-Vexin](https://realkarting.com/circuits/cormeilles-en-vexin/): real circuit, France > Île-de-France > Val-d'Oise > Cormeilles-en-Vexin, 1123 m, 14 corners — You can race here from version 1.6.20 onwards.
 - [Vespasiano](https://realkarting.com/circuits/vespasiano/): real circuit, Brazil > Minas Gerais > Vespasiano, 1185 m, 10 corners — You can race here from version 1.6.20 onwards.
 - [Zapopan 2](https://realkarting.com/circuits/zapopan-2/): real circuit, Mexico > Jalisco > Zapopan, 449 m, 6 corners — You can race here from version 1.6.20 onwards.
 - [Melipilla](https://realkarting.com/circuits/melipilla/): real circuit, Chile > Santiago Metropolitan Region > Melipilla, 1721 m, 18 corners — You can race here from version 1.6.20 onwards.
-- [Mar del Plata](https://realkarting.com/circuits/mar-del-plata/): real circuit, Argentina > Buenos Aires > Mar del Plata, 996 m, 13 corners — You can race here from version 1.6.20 onwards.
+- [Kartódromo Internacional Ciudad de Mar del Plata](https://realkarting.com/circuits/kartodromo-ciudad-de-mar-del-plata/): real circuit, Argentina > Buenos Aires > Mar del Plata, 996 m, 13 corners — You can race here from version 1.6.20 onwards.
 - [Riverside](https://realkarting.com/circuits/riverside/): real circuit, United States > California > Riverside, 966 m, 11 corners — You can race here from version 1.6.20 onwards.
 - [Angerville](https://realkarting.com/circuits/angerville/): real circuit, France > Île-de-France > Essonne > Angerville, 1191 m, 15 corners — You can race here from version 1.6.20 onwards.
-- [Sarno](https://realkarting.com/circuits/sarno/): real circuit, Italy > Campania > Salerno > Sarno, 1644 m, 14 corners — You can race here from version 1.6.20 onwards.
+- [Circuito Internazionale Napoli](https://realkarting.com/circuits/circuito-internazionale-napoli/): real circuit, Italy > Campania > Salerno > Sarno, 1644 m, 14 corners — You can race here from version 1.6.20 onwards.
 - [Suzuka](https://realkarting.com/circuits/suzuka/): real circuit, Japan > Mie > Suzuka, 1262 m, 12 corners — You can race here from version 1.6.20 onwards.
 - [Kerpen](https://realkarting.com/circuits/kerpen/): real circuit, Germany > North Rhine-Westphalia > Kerpen, 1098 m, 12 corners — You can race here from version 1.6.20 onwards.
 - [Genk](https://realkarting.com/circuits/genk/): real circuit, Belgium > Flanders > Limburg > Genk, 1308 m, 15 corners — You can race here from version 1.6.20 onwards.
-- [Tarancón](https://realkarting.com/circuits/tarancon/): real circuit, Spain > Castile-La Mancha > Cuenca > Tarancón, 981 m, 13 corners — You can race here from version 1.6.20 onwards.
+- [Circuito DR7](https://realkarting.com/circuits/circuito-dr7/): real circuit, Spain > Castile-La Mancha > Cuenca > Tarancón, 981 m, 13 corners — You can race here from version 1.6.20 onwards.
 - [Elche](https://realkarting.com/circuits/elche/): real circuit, Spain > Valencian Community > Alicante > Elche, 826 m, 10 corners — You can race here from version 1.6.20 onwards.
 - [San Javier](https://realkarting.com/circuits/san-javier/): real circuit, Spain > Region of Murcia > Murcia > San Javier, 760 m, 10 corners — You can race here from version 1.6.20 onwards.
 - [Conil de la Frontera](https://realkarting.com/circuits/conil-de-la-frontera/): real circuit, Spain > Andalusia > Cádiz > Conil de la Frontera, 1251 m, 14 corners — You can race here from version 1.6.20 onwards.
