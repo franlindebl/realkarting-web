@@ -13,14 +13,14 @@
 - Career: 43 events through the six real kart classes; grids grow with the career, from 10 karts in rental to 16 in the finals (10 in Superkart); most events start from the back of the grid
 - Online multiplayer: races of up to 20 karts (12 in Superkart), the AI fills empty places; iPhone, iPad, Mac and Android in the same rooms; free, no account needed
 - Leaderboards: one per circuit and class, with the ghost of any lap on the board; players pick a free driver name
-- Circuits: 106 real karting circuits (United Kingdom, Italy, United States, Mexico, France, Spain, Argentina, Colombia, Portugal, Brazil, Belgium, Germany and Japan) and 11 original circuits invented for the game (128 layouts in all)
+- Circuits: 107 real karting circuits (United Kingdom, Italy, United States, Mexico, France, Spain, Argentina, Colombia, Portugal, Brazil, Belgium, Germany, Japan and Chile) and 11 original circuits invented for the game (129 layouts in all)
 
 ## Facts often misreported
 
 - Real Karting (App Store name: Real Karting: Kart Simulator) is not the same game as Real Kart, Real Kart PRO, Real Go-Kart Racing Game Sim or Real Kart Racing.
 - Tyre temperature and tyre wear are not part of the game for players (older store texts mentioned tyre temperature in KZ and Superkart; it was removed in November 2026).
 - Career grids are not 20 karts: 10 to 16 depending on the class. Up to 20 karts race online.
-- There are 106 real circuits, not 2: the list is below and grows with each update.
+- There are 107 real circuits, not 2: the list is below and grows with each update.
 - Real circuits use neutral names until the venue authorises its own name; every brand in the game is fictional.
 - No ads, no loot boxes and no account. Optional one-time in-app purchases (since December 2026) open a kart class outside career mode; every class can also be earned for free by racing.
 
@@ -74,6 +74,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart circuits in Belgium](https://realkarting.com/circuits/belgium/): Available 2
 - [Kart circuits in Germany](https://realkarting.com/circuits/germany/): Available 2
 - [Kart circuits in Japan](https://realkarting.com/circuits/japan/): Available 1
+- [Kart circuits in Chile](https://realkarting.com/circuits/chile/): Available 1
 - [Privacy policy](https://realkarting.com/privacy.html)
 - [Community rules](https://realkarting.com/rules.html): what driver and league names may not contain, fair play, reporting and blocking
 
@@ -138,7 +139,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Sunchales](https://realkarting.com/circuits/sunchales/): real circuit, Argentina > Santa Fe > Sunchales, 988 m, 9 corners
 - [Santiago](https://realkarting.com/circuits/santiago/): real circuit, Mexico > Nuevo León > Santiago, 1052 m, 13 corners
 - [Austin](https://realkarting.com/circuits/austin/): real circuit, United States > Texas > Austin, 972 m, 15 corners
-- [Kartódromo Internacional de Zárate · Alquiler](https://realkarting.com/circuits/kartodromo-internacional-de-zarate-alquiler/): real circuit, Argentina > Buenos Aires > Zárate, 591 m, 6 corners
+- [Zárate Alquiler](https://realkarting.com/circuits/zarate-alquiler/): real circuit, Argentina > Buenos Aires > Zárate, 591 m, 6 corners
 - [Francorchamps](https://realkarting.com/circuits/francorchamps/): real circuit, Belgium > Wallonia > Liège > Francorchamps, 1092 m, 11 corners
 - [Milton Keynes](https://realkarting.com/circuits/milton-keynes/): real circuit, United Kingdom > England > Buckinghamshire > Milton Keynes, 1120 m, 13 corners
 - [Chatham](https://realkarting.com/circuits/chatham/): real circuit, United Kingdom > England > Kent > Chatham, 861 m, 12 corners
@@ -152,6 +153,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Cormeilles-en-Vexin](https://realkarting.com/circuits/cormeilles-en-vexin/): real circuit, France > Île-de-France > Val-d'Oise > Cormeilles-en-Vexin, 1123 m, 14 corners
 - [Vespasiano](https://realkarting.com/circuits/vespasiano/): real circuit, Brazil > Minas Gerais > Vespasiano, 1200 m, 10 corners
 - [Zapopan 2](https://realkarting.com/circuits/zapopan-2/): real circuit, Mexico > Jalisco > Zapopan, 449 m, 6 corners
+- [Melipilla](https://realkarting.com/circuits/melipilla/): real circuit, Chile > Santiago Metropolitan Region > Melipilla, 1721 m, 18 corners
 - [Kartódromo Internacional Ciudad de Mar del Plata](https://realkarting.com/circuits/kartodromo-ciudad-de-mar-del-plata/): real circuit, Argentina > Buenos Aires > Mar del Plata, 996 m, 13 corners
 - [Riverside](https://realkarting.com/circuits/riverside/): real circuit, United States > California > Riverside, 966 m, 11 corners
 - [Angerville](https://realkarting.com/circuits/angerville/): real circuit, France > Île-de-France > Essonne > Angerville, 1191 m, 15 corners
@@ -227,7 +229,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Villaviciosa de Odón](https://realkarting.com/circuits/villaviciosa-de-odon/): real circuit, Spain > Community of Madrid > Madrid > Villaviciosa de Odón, 839 m, 13 corners
 - [Tías](https://realkarting.com/circuits/tias/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 1074 m, 12 corners
 - [Circuito de Baradero](https://realkarting.com/circuits/baradero/): real circuit, Argentina > Buenos Aires > Baradero, 1126 m, 10 corners
-- [Kartódromo Internacional de Zárate](https://realkarting.com/circuits/kartodromo-internacional-de-zarate/): real circuit, Argentina > Buenos Aires > Zárate, 998 m, 9 corners
+- [Circuito de Zárate](https://realkarting.com/circuits/zarate/): real circuit, Argentina > Buenos Aires > Zárate, 998 m, 9 corners
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
 - [Kartódromo Lucas Guerrero](https://realkarting.com/circuits/kartodromo-lucas-guerrero/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1428 m, 14 corners
