@@ -129,7 +129,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 ## Real circuits
 
 - [Battipaglia](https://realkarting.com/circuits/battipaglia/): real circuit, Italy > Campania > Salerno > Battipaglia, 1310 m, 12 corners
-- [Triscina](https://realkarting.com/circuits/triscina/): real circuit, Italy > Sicily > Trapani > Castelvetrano, 1253 m, 12 corners
+- [Triscina](https://realkarting.com/circuits/triscina/): real circuit, Italy > Sicily > Trapani > Castelvetrano, 1250 m, 12 corners
 - [Siena](https://realkarting.com/circuits/siena/): real circuit, Italy > Tuscany > Siena > Castelnuovo Berardenga, 1015 m, 7 corners
 - [Val Vibrata](https://realkarting.com/circuits/val-vibrata/): real circuit, Italy > Abruzzo > Teramo > Sant'Egidio alla Vibrata, 1273 m, 11 corners
 - [Corridonia](https://realkarting.com/circuits/corridonia/): real circuit, Italy > Marche > Macerata > Corridonia, 986 m, 10 corners
@@ -138,26 +138,26 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Santiago](https://realkarting.com/circuits/santiago/): real circuit, Mexico > Nuevo León > Santiago, 1052 m, 13 corners
 - [Austin](https://realkarting.com/circuits/austin/): real circuit, United States > Texas > Austin, 972 m, 15 corners
 - [Zárate Alquiler](https://realkarting.com/circuits/zarate-alquiler/): real circuit, Argentina > Buenos Aires > Zárate, 591 m, 6 corners
-- [Francorchamps](https://realkarting.com/circuits/francorchamps/): real circuit, Belgium > Wallonia > Liège > Francorchamps, 1082 m, 11 corners
+- [Francorchamps](https://realkarting.com/circuits/francorchamps/): real circuit, Belgium > Wallonia > Liège > Francorchamps, 1092 m, 11 corners
 - [Milton Keynes](https://realkarting.com/circuits/milton-keynes/): real circuit, United Kingdom > England > Buckinghamshire > Milton Keynes, 1120 m, 13 corners
 - [Chatham](https://realkarting.com/circuits/chatham/): real circuit, United Kingdom > England > Kent > Chatham, 861 m, 12 corners
 - [Whilton](https://realkarting.com/circuits/whilton/): real circuit, United Kingdom > England > Northamptonshire > Whilton, 1052 m, 14 corners
-- [Jesolo](https://realkarting.com/circuits/jesolo/): real circuit, Italy > Veneto > Venice > Jesolo, 1047 m, 13 corners
-- [Prokart Raceland](https://realkarting.com/circuits/prokart-raceland/): real circuit, Germany > Bavaria > Wackersdorf, 1196 m, 11 corners
-- [Gran Karting Club](https://realkarting.com/circuits/gran-karting-club/): real circuit, Spain > Canary Islands > Las Palmas > San Bartolomé de Tirajana, 951 m, 15 corners
-- [Arona](https://realkarting.com/circuits/arona/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 1205 m, 15 corners
+- [Jesolo](https://realkarting.com/circuits/jesolo/): real circuit, Italy > Veneto > Venice > Jesolo, 1045 m, 13 corners
+- [Prokart Raceland](https://realkarting.com/circuits/prokart-raceland/): real circuit, Germany > Bavaria > Wackersdorf, 1190 m, 11 corners
+- [Gran Karting Club](https://realkarting.com/circuits/gran-karting-club/): real circuit, Spain > Canary Islands > Las Palmas > San Bartolomé de Tirajana, 960 m, 15 corners
+- [Arona](https://realkarting.com/circuits/arona/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 1200 m, 15 corners
 - [Arona · 2](https://realkarting.com/circuits/arona-2/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 981 m, 13 corners
 - [Huimilpan](https://realkarting.com/circuits/huimilpan/): real circuit, Mexico > Querétaro > Huimilpan, 1387 m, 12 corners
 - [Cormeilles-en-Vexin](https://realkarting.com/circuits/cormeilles-en-vexin/): real circuit, France > Île-de-France > Val-d'Oise > Cormeilles-en-Vexin, 1123 m, 14 corners
-- [Vespasiano](https://realkarting.com/circuits/vespasiano/): real circuit, Brazil > Minas Gerais > Vespasiano, 1185 m, 10 corners
+- [Vespasiano](https://realkarting.com/circuits/vespasiano/): real circuit, Brazil > Minas Gerais > Vespasiano, 1200 m, 10 corners
 - [Zapopan 2](https://realkarting.com/circuits/zapopan-2/): real circuit, Mexico > Jalisco > Zapopan, 449 m, 6 corners
 - [Melipilla](https://realkarting.com/circuits/melipilla/): real circuit, Chile > Santiago Metropolitan Region > Melipilla, 1721 m, 18 corners
 - [Kartódromo Internacional Ciudad de Mar del Plata](https://realkarting.com/circuits/kartodromo-ciudad-de-mar-del-plata/): real circuit, Argentina > Buenos Aires > Mar del Plata, 996 m, 13 corners
 - [Riverside](https://realkarting.com/circuits/riverside/): real circuit, United States > California > Riverside, 966 m, 11 corners
 - [Angerville](https://realkarting.com/circuits/angerville/): real circuit, France > Île-de-France > Essonne > Angerville, 1191 m, 15 corners
-- [Circuito Internazionale Napoli](https://realkarting.com/circuits/circuito-internazionale-napoli/): real circuit, Italy > Campania > Salerno > Sarno, 1644 m, 14 corners
-- [Suzuka](https://realkarting.com/circuits/suzuka/): real circuit, Japan > Mie > Suzuka, 1262 m, 12 corners
-- [Kerpen](https://realkarting.com/circuits/kerpen/): real circuit, Germany > North Rhine-Westphalia > Kerpen, 1098 m, 12 corners
+- [Circuito Internazionale Napoli](https://realkarting.com/circuits/circuito-internazionale-napoli/): real circuit, Italy > Campania > Salerno > Sarno, 1670 m, 14 corners
+- [Suzuka](https://realkarting.com/circuits/suzuka/): real circuit, Japan > Mie > Suzuka, 1264 m, 12 corners
+- [Kerpen](https://realkarting.com/circuits/kerpen/): real circuit, Germany > North Rhine-Westphalia > Kerpen, 1107 m, 12 corners
 - [Genk](https://realkarting.com/circuits/genk/): real circuit, Belgium > Flanders > Limburg > Genk, 1308 m, 15 corners
 - [Circuito DR7](https://realkarting.com/circuits/circuito-dr7/): real circuit, Spain > Castile-La Mancha > Cuenca > Tarancón, 981 m, 13 corners
 - [Elche](https://realkarting.com/circuits/elche/): real circuit, Spain > Valencian Community > Alicante > Elche, 826 m, 10 corners
@@ -175,24 +175,24 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Karting Coma-ruga](https://realkarting.com/circuits/karting-coma-ruga/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 699 m, 10 corners
 - [Karting Empuriabrava](https://realkarting.com/circuits/karting-empuriabrava/): real circuit, Spain > Catalonia > Girona > Castelló d'Empúries, 715 m, 10 corners
 - [Viana do Castelo](https://realkarting.com/circuits/viana-do-castelo/): real circuit, Portugal > Norte > Viana do Castelo > Viana do Castelo, 1117 m, 9 corners
-- [Tías · 1 + 2](https://realkarting.com/circuits/tias-internacional/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 1794 m, 22 corners
-- [Tías · 2](https://realkarting.com/circuits/tias-2/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 702 m, 8 corners
+- [Tías · 1 + 2](https://realkarting.com/circuits/tias-internacional/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 1764 m, 22 corners
+- [Tías · 2](https://realkarting.com/circuits/tias-2/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 691 m, 8 corners
 - [Paracuellos de Jarama](https://realkarting.com/circuits/paracuellos-de-jarama/): real circuit, Spain > Community of Madrid > Madrid > Paracuellos de Jarama, 411 m, 7 corners
 - [Rivas-Vaciamadrid](https://realkarting.com/circuits/rivas-vaciamadrid/): real circuit, Spain > Community of Madrid > Madrid > Rivas-Vaciamadrid, 697 m, 15 corners
 - [Ciudad Evita](https://realkarting.com/circuits/ciudad-evita/): real circuit, Argentina > Buenos Aires > Ciudad Evita, 1003 m, 10 corners
-- [Vic](https://realkarting.com/circuits/vic/): real circuit, Spain > Catalonia > Barcelona > Vic, 1260 m, 13 corners
+- [Vic](https://realkarting.com/circuits/vic/): real circuit, Spain > Catalonia > Barcelona > Vic, 1263 m, 13 corners
 - [Recas](https://realkarting.com/circuits/recas/): real circuit, Spain > Castile-La Mancha > Toledo > Recas, 1235 m, 16 corners
 - [La Morgal](https://realkarting.com/circuits/la-morgal/): real circuit, Spain > Principality of Asturias > Asturias > La Morgal, 1385 m, 21 corners
 - [Circuito ER71](https://realkarting.com/circuits/circuito-er71/): real circuit, Spain > Extremadura > Badajoz > Talavera la Real, 1370 m, 14 corners
 - [Sallent](https://realkarting.com/circuits/sallent/): real circuit, Spain > Catalonia > Barcelona > Sallent, 1080 m, 14 corners
-- [Alcañiz](https://realkarting.com/circuits/alcaniz/): real circuit, Spain > Aragon > Teruel > Alcañiz, 1638 m, 10 corners
-- [KartCenter Campillos](https://realkarting.com/circuits/kartcenter-campillos/): real circuit, Spain > Andalusia > Málaga > Campillos, 1570 m, 18 corners
+- [Alcañiz](https://realkarting.com/circuits/alcaniz/): real circuit, Spain > Aragon > Teruel > Alcañiz, 1672 m, 10 corners
+- [KartCenter Campillos](https://realkarting.com/circuits/kartcenter-campillos/): real circuit, Spain > Andalusia > Málaga > Campillos, 1580 m, 18 corners
 - [Circuito Kotarr](https://realkarting.com/circuits/circuito-kotarr/): real circuit, Spain > Castile and León > Burgos > Tubilla del Lago, 1777 m, 10 corners
 - [Karting Sevilla](https://realkarting.com/circuits/karting-sevilla/): real circuit, Spain > Andalusia > Sevilla > Alcalá del Río, 1560 m, 17 corners
-- [Zuera](https://realkarting.com/circuits/zuera/): real circuit, Spain > Aragon > Zaragoza > Zuera, 1692 m, 12 corners
+- [Zuera](https://realkarting.com/circuits/zuera/): real circuit, Spain > Aragon > Zaragoza > Zuera, 1699 m, 12 corners
 - [Circuito de Cremona](https://realkarting.com/circuits/cremona/): real circuit, Italy > Lombardy > Cremona > San Martino del Lago, 1218 m, 13 corners
 - [Kartpetania](https://realkarting.com/circuits/kartpetania/): real circuit, Spain > Castile and León > Segovia > Espirdo, 1139 m, 14 corners
-- [Circuito de Castrezzato](https://realkarting.com/circuits/castrezzato/): real circuit, Italy > Lombardy > Brescia > Castrezzato, 1296 m, 13 corners
+- [Circuito de Castrezzato](https://realkarting.com/circuits/castrezzato/): real circuit, Italy > Lombardy > Brescia > Castrezzato, 1300 m, 13 corners
 - [La Conca](https://realkarting.com/circuits/la-conca/): real circuit, Italy > Apulia > Lecce > Muro Leccese, 1227 m, 12 corners
 - [Circuito de Sonoma](https://realkarting.com/circuits/sonoma/): real circuit, United States > California > Sonoma, 1097 m, 10 corners
 - [Circuito de Homestead](https://realkarting.com/circuits/homestead/): real circuit, United States > Florida > Homestead, 1087 m, 12 corners
@@ -201,7 +201,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de New Caney](https://realkarting.com/circuits/new-caney/): real circuit, United States > Texas > New Caney, 1243 m, 15 corners
 - [Circuito de New Castle](https://realkarting.com/circuits/new-castle/): real circuit, United States > Indiana > New Castle, 1674 m, 18 corners
 - [Circuito de Dawsonville](https://realkarting.com/circuits/dawsonville/): real circuit, United States > Georgia > Dawsonville, 1258 m, 10 corners
-- [Circuito de Lonato](https://realkarting.com/circuits/lonato/): real circuit, Italy > Lombardy > Brescia > Lonato del Garda, 1175 m, 12 corners
+- [Circuito de Lonato](https://realkarting.com/circuits/lonato/): real circuit, Italy > Lombardy > Brescia > Lonato del Garda, 1200 m, 12 corners
 - [Circuito de Cervia](https://realkarting.com/circuits/cervia/): real circuit, Italy > Emilia-Romagna > Ravenna > Cervia, 919 m, 12 corners
 - [Circuito de Orlando](https://realkarting.com/circuits/orlando/): real circuit, United States > Florida > Orlando, 1164 m, 14 corners
 - [Circuito de Mooresville](https://realkarting.com/circuits/mooresville/): real circuit, United States > North Carolina > Mooresville, 1205 m, 11 corners
@@ -215,9 +215,9 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito de Villavicencio](https://realkarting.com/circuits/villavicencio/): real circuit, Colombia > Meta > Villavicencio, 1017 m, 13 corners
 - [Circuito de Chachagüí](https://realkarting.com/circuits/chachagui/): real circuit, Colombia > Nariño > Chachagüí, 1003 m, 11 corners
 - [Circuito de Jilotzingo](https://realkarting.com/circuits/jilotzingo/): real circuit, Mexico > Estado de México > Jilotzingo, 1261 m, 11 corners
-- [Circuit de Salbris](https://realkarting.com/circuits/salbris/): real circuit, France > Centre-Val de Loire > Loir-et-Cher > Salbris, 1465 m, 13 corners
-- [Le Mans](https://realkarting.com/circuits/le-mans/): real circuit, France > Pays de la Loire > Sarthe > Le Mans, 1377 m, 14 corners
-- [Aunay-les-Bois · Essay](https://realkarting.com/circuits/essay/): real circuit, France > Normandy > Orne > Aunay-les-Bois, 1208 m, 10 corners
+- [Circuit de Salbris](https://realkarting.com/circuits/salbris/): real circuit, France > Centre-Val de Loire > Loir-et-Cher > Salbris, 1500 m, 13 corners
+- [Le Mans](https://realkarting.com/circuits/le-mans/): real circuit, France > Pays de la Loire > Sarthe > Le Mans, 1384 m, 14 corners
+- [Aunay-les-Bois · Essay](https://realkarting.com/circuits/essay/): real circuit, France > Normandy > Orne > Aunay-les-Bois, 1215 m, 10 corners
 - [Karting Pinto](https://realkarting.com/circuits/karting-pinto/): real circuit, Spain > Community of Madrid > Madrid > Pinto, 977 m, 10 corners
 - [Karting Cabanillas](https://realkarting.com/circuits/karting-cabanillas/): real circuit, Spain > Castile-La Mancha > Guadalajara > Cabanillas del Campo, 708 m, 11 corners
 - [Karting Ángel Burgueño (Clásico)](https://realkarting.com/circuits/karting-angel-burgueno-clasico/): real circuit, Spain > Community of Madrid > Madrid > Pedrezuela, 646 m, 11 corners
@@ -225,14 +225,14 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Ariza Racing Circuit](https://realkarting.com/circuits/ariza-racing-circuit/): real circuit, Spain > Castile-La Mancha > Toledo > Fuensalida, 702 m, 9 corners
 - [Henakart](https://realkarting.com/circuits/henakart/): real circuit, Spain > Community of Madrid > Madrid > San Fernando de Henares, 590 m, 7 corners
 - [Circuito de Villaviciosa de Odón](https://realkarting.com/circuits/villaviciosa-de-odon/): real circuit, Spain > Community of Madrid > Madrid > Villaviciosa de Odón, 839 m, 13 corners
-- [Tías](https://realkarting.com/circuits/tias/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 1095 m, 12 corners
+- [Tías](https://realkarting.com/circuits/tias/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 1074 m, 12 corners
 - [Circuito de Baradero](https://realkarting.com/circuits/baradero/): real circuit, Argentina > Buenos Aires > Baradero, 1126 m, 10 corners
 - [Circuito de Zárate](https://realkarting.com/circuits/zarate/): real circuit, Argentina > Buenos Aires > Zárate, 998 m, 9 corners
 - [Circuito de Río Cuarto](https://realkarting.com/circuits/rio-cuarto/): real circuit, Argentina > Córdoba > Río Cuarto, 1017 m, 9 corners
 - [Circuito de Vendrell](https://realkarting.com/circuits/vendrell/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 1269 m, 14 corners
-- [Kartódromo Lucas Guerrero](https://realkarting.com/circuits/kartodromo-lucas-guerrero/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1427 m, 14 corners
+- [Kartódromo Lucas Guerrero](https://realkarting.com/circuits/kartodromo-lucas-guerrero/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1428 m, 14 corners
 - [Leganés](https://realkarting.com/circuits/leganes/): real circuit, Spain > Community of Madrid > Madrid > Leganés, 635 m, 15 corners
-- [San Sebastián de los Reyes](https://realkarting.com/circuits/san-sebastian-de-los-reyes/): real circuit, Spain > Community of Madrid > Madrid > San Sebastián de los Reyes, 541 m, 12 corners
+- [San Sebastián de los Reyes](https://realkarting.com/circuits/san-sebastian-de-los-reyes/): real circuit, Spain > Community of Madrid > Madrid > San Sebastián de los Reyes, 528 m, 12 corners
 
 ## Original circuits (fictional, exist only in the game)
 
