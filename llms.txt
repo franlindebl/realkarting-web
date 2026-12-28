@@ -137,12 +137,12 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Ugento](https://realkarting.com/circuits/ugento/): real circuit, Italy > Apulia > Lecce > Ugento, 1371 m, 13 corners
 - [Sestu](https://realkarting.com/circuits/sestu/): real circuit, Italy > Sardinia > Cagliari > Sestu, 846 m, 7 corners
 - [Trevi](https://realkarting.com/circuits/trevi/): real circuit, Italy > Umbria > Perugia > Trevi, 878 m, 8 corners
-- [Santa Domenica Talao](https://realkarting.com/circuits/santa-domenica-talao/): real circuit, Italy > Calabria > Cosenza > Santa Domenica Talao, 726 m, 9 corners
+- [Pista Sunday Club Talao](https://realkarting.com/circuits/pista-sunday-club-talao/): real circuit, Italy > Calabria > Cosenza > Santa Domenica Talao, 726 m, 9 corners
 - [Villafranca de Córdoba](https://realkarting.com/circuits/villafranca-de-cordoba/): real circuit, Spain > Andalusia > Córdoba > Villafranca de Córdoba, 1121 m, 18 corners
 - [Viterbo](https://realkarting.com/circuits/viterbo/): real circuit, Italy > Lazio > Viterbo > Viterbo, 1298 m, 15 corners
 - [Busca](https://realkarting.com/circuits/busca/): real circuit, Italy > Piedmont > Cuneo > Busca, 1602 m, 18 corners
 - [Alghero](https://realkarting.com/circuits/alghero/): real circuit, Italy > Sardinia > Sassari > Alghero, 1184 m, 15 corners
-- [Battipaglia](https://realkarting.com/circuits/battipaglia/): real circuit, Italy > Campania > Salerno > Battipaglia, 1310 m, 12 corners
+- [Circuito del Sele](https://realkarting.com/circuits/circuito-del-sele/): real circuit, Italy > Campania > Salerno > Battipaglia, 1310 m, 12 corners
 - [Triscina](https://realkarting.com/circuits/triscina/): real circuit, Italy > Sicily > Trapani > Castelvetrano, 1250 m, 12 corners
 - [Siena](https://realkarting.com/circuits/siena/): real circuit, Italy > Tuscany > Siena > Castelnuovo Berardenga, 1015 m, 7 corners
 - [Val Vibrata](https://realkarting.com/circuits/val-vibrata/): real circuit, Italy > Abruzzo > Teramo > Sant'Egidio alla Vibrata, 1273 m, 11 corners
