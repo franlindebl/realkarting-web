@@ -155,7 +155,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Vespasiano](https://realkarting.com/circuits/vespasiano/): real circuit, Brazil > Minas Gerais > Vespasiano, 1200 m, 10 corners
 - [Zapopan 2](https://realkarting.com/circuits/zapopan-2/): real circuit, Mexico > Jalisco > Zapopan, 449 m, 6 corners
 - [Kartódromo Internacional Ciudad de Mar del Plata](https://realkarting.com/circuits/kartodromo-ciudad-de-mar-del-plata/): real circuit, Argentina > Buenos Aires > Mar del Plata, 996 m, 13 corners
-- [Riverside](https://realkarting.com/circuits/riverside/): real circuit, United States > California > Riverside, 966 m, 11 corners
+- [Adams Motorsports Park](https://realkarting.com/circuits/adams-motorsports-park/): real circuit, United States > California > Riverside, 966 m, 11 corners
 - [Angerville](https://realkarting.com/circuits/angerville/): real circuit, France > Île-de-France > Essonne > Angerville, 1191 m, 15 corners
 - [Circuito Internazionale Napoli](https://realkarting.com/circuits/circuito-internazionale-napoli/): real circuit, Italy > Campania > Salerno > Sarno, 1670 m, 14 corners
 - [Suzuka](https://realkarting.com/circuits/suzuka/): real circuit, Japan > Mie > Suzuka, 1264 m, 12 corners
