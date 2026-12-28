@@ -152,7 +152,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Santiago](https://realkarting.com/circuits/santiago/): real circuit, Mexico > Nuevo León > Santiago, 1052 m, 13 corners
 - [Austin](https://realkarting.com/circuits/austin/): real circuit, United States > Texas > Austin, 972 m, 15 corners
 - [Kartódromo Internacional de Zárate · Alquiler](https://realkarting.com/circuits/kartodromo-internacional-de-zarate-alquiler/): real circuit, Argentina > Buenos Aires > Zárate, 591 m, 6 corners
-- [Francorchamps](https://realkarting.com/circuits/francorchamps/): real circuit, Belgium > Wallonia > Liège > Francorchamps, 1092 m, 11 corners
+- [RACB Karting de Spa-Francorchamps](https://realkarting.com/circuits/racb-karting-de-spa-francorchamps/): real circuit, Belgium > Wallonia > Liège > Francorchamps, 1092 m, 11 corners
 - [Milton Keynes](https://realkarting.com/circuits/milton-keynes/): real circuit, United Kingdom > England > Buckinghamshire > Milton Keynes, 1120 m, 13 corners
 - [Chatham](https://realkarting.com/circuits/chatham/): real circuit, United Kingdom > England > Kent > Chatham, 861 m, 12 corners
 - [Whilton](https://realkarting.com/circuits/whilton/): real circuit, United Kingdom > England > Northamptonshire > Whilton, 1052 m, 14 corners
