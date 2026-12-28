@@ -13,14 +13,14 @@
 - Career: 43 events through the six real kart classes; grids grow with the career, from 10 karts in rental to 16 in the finals (10 in Superkart); most events start from the back of the grid
 - Online multiplayer: races of up to 20 karts (12 in Superkart), the AI fills empty places; iPhone, iPad, Mac and Android in the same rooms; free, no account needed
 - Leaderboards: one per circuit and class, with the ghost of any lap on the board; players pick a free driver name
-- Circuits: 112 real karting circuits (United Kingdom, Italy, United States, Mexico, France, Spain, Argentina, Colombia, Portugal, Brazil, Belgium, Germany and Japan) and 11 original circuits invented for the game (134 layouts in all)
+- Circuits: 116 real karting circuits (United Kingdom, Italy, United States, Mexico, France, Spain, Argentina, Colombia, Portugal, Brazil, Belgium, Germany and Japan) and 11 original circuits invented for the game (138 layouts in all)
 
 ## Facts often misreported
 
 - Real Karting (App Store name: Real Karting: Kart Simulator) is not the same game as Real Kart, Real Kart PRO, Real Go-Kart Racing Game Sim or Real Kart Racing.
 - Tyre temperature and tyre wear are not part of the game for players (older store texts mentioned tyre temperature in KZ and Superkart; it was removed in November 2026).
 - Career grids are not 20 karts: 10 to 16 depending on the class. Up to 20 karts race online.
-- There are 112 real circuits, not 2: the list is below and grows with each update.
+- There are 116 real circuits, not 2: the list is below and grows with each update.
 - Real circuits use neutral names until the venue authorises its own name; every brand in the game is fictional.
 - No ads, no loot boxes and no account. Optional one-time in-app purchases (since December 2026) open a kart class outside career mode; every class can also be earned for free by racing.
 
@@ -56,7 +56,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuits index](https://realkarting.com/circuits/)
 - [Original circuits](https://realkarting.com/circuits/originals/): 11 original circuits, 22 layouts
 - [Kart circuits in the United Kingdom](https://realkarting.com/circuits/united-kingdom/): Available 3
-- [Kart tracks in Italy](https://realkarting.com/circuits/italy/): Available 21
+- [Kart tracks in Italy](https://realkarting.com/circuits/italy/): Available 25
 - [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 10
 - [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 7
 - [Kart circuits in France](https://realkarting.com/circuits/france/): Available 5
@@ -127,6 +127,10 @@ The career follows the real kart classes, from rental karts to Superkarts:
 
 ## Real circuits
 
+- [Ispica](https://realkarting.com/circuits/ispica/): real circuit, Italy > Sicily > Ragusa > Ispica, 984 m, 11 corners
+- [Roccanova](https://realkarting.com/circuits/roccanova/): real circuit, Italy > Basilicata > Potenza > Roccanova, 722 m, 8 corners
+- [Precenicco](https://realkarting.com/circuits/precenicco/): real circuit, Italy > Friuli-Venezia Giulia > Udine > Precenicco, 1184 m, 12 corners
+- [Ronco Scrivia](https://realkarting.com/circuits/ronco-scrivia/): real circuit, Italy > Liguria > Genoa > Ronco Scrivia, 494 m, 9 corners
 - [Ugento](https://realkarting.com/circuits/ugento/): real circuit, Italy > Apulia > Lecce > Ugento, 1371 m, 13 corners
 - [Sestu](https://realkarting.com/circuits/sestu/): real circuit, Italy > Sardinia > Cagliari > Sestu, 846 m, 7 corners
 - [Trevi](https://realkarting.com/circuits/trevi/): real circuit, Italy > Umbria > Perugia > Trevi, 878 m, 8 corners
