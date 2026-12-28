@@ -187,7 +187,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Oliva](https://realkarting.com/circuits/oliva/): real circuit, Spain > Valencian Community > Valencia > Oliva, 932 m, 9 corners
 - [Karting Coma-ruga](https://realkarting.com/circuits/karting-coma-ruga/): real circuit, Spain > Catalonia > Tarragona > El Vendrell, 699 m, 10 corners
 - [Karting Empuriabrava](https://realkarting.com/circuits/karting-empuriabrava/): real circuit, Spain > Catalonia > Girona > Castelló d'Empúries, 715 m, 10 corners
-- [Viana do Castelo](https://realkarting.com/circuits/viana-do-castelo/): real circuit, Portugal > Norte > Viana do Castelo > Viana do Castelo, 1117 m, 9 corners
+- [Kartódromo de Viana](https://realkarting.com/circuits/kartodromo-de-viana/): real circuit, Portugal > Norte > Viana do Castelo > Viana do Castelo, 1117 m, 9 corners
 - [Tías · 1 + 2](https://realkarting.com/circuits/tias-internacional/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 1764 m, 22 corners
 - [Tías · 2](https://realkarting.com/circuits/tias-2/): real circuit, Spain > Canary Islands > Las Palmas > Tías, 691 m, 8 corners
 - [Paracuellos de Jarama](https://realkarting.com/circuits/paracuellos-de-jarama/): real circuit, Spain > Community of Madrid > Madrid > Paracuellos de Jarama, 411 m, 7 corners
