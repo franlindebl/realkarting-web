@@ -60,10 +60,10 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 10
 - [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 7
 - [Kart circuits in France](https://realkarting.com/circuits/france/): Available 5
-- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 48
+- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 48 · Coming soon 1
 - [Karting in Pontevedra](https://realkarting.com/circuits/spain/pontevedra/): Available 3 (Pontevedra, Spain)
 - [Karting in Las Palmas](https://realkarting.com/circuits/spain/las-palmas/): Available 4 (Las Palmas, Spain)
-- [Kart circuits in Tarragona](https://realkarting.com/circuits/spain/tarragona/): Available 3 (Tarragona, Spain)
+- [Kart circuits in Tarragona](https://realkarting.com/circuits/spain/tarragona/): Available 3 · Coming soon 1 (Tarragona, Spain)
 - [Kart circuits in Barcelona](https://realkarting.com/circuits/spain/barcelona/): Available 4 (Barcelona, Spain)
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 9 (Madrid, Spain)
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 7
@@ -161,7 +161,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Gran Karting Club](https://realkarting.com/circuits/gran-karting-club/): real circuit, Spain > Canary Islands > Las Palmas > San Bartolomé de Tirajana, 960 m, 15 corners
 - [Arona](https://realkarting.com/circuits/arona/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 1200 m, 15 corners
 - [Arona · 2](https://realkarting.com/circuits/arona-2/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 981 m, 13 corners
-- [Huimilpan](https://realkarting.com/circuits/huimilpan/): real circuit, Mexico > Querétaro > Huimilpan, 1387 m, 12 corners
+- [Kartódromo Internacional de Querétaro](https://realkarting.com/circuits/kartodromo-internacional-de-queretaro/): real circuit, Mexico > Querétaro > Huimilpan, 1387 m, 12 corners
 - [Cormeilles-en-Vexin](https://realkarting.com/circuits/cormeilles-en-vexin/): real circuit, France > Île-de-France > Val-d'Oise > Cormeilles-en-Vexin, 1123 m, 14 corners
 - [Vespasiano](https://realkarting.com/circuits/vespasiano/): real circuit, Brazil > Minas Gerais > Vespasiano, 1200 m, 10 corners
 - [Zapopan 2](https://realkarting.com/circuits/zapopan-2/): real circuit, Mexico > Jalisco > Zapopan, 449 m, 6 corners
@@ -246,6 +246,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kartódromo Lucas Guerrero](https://realkarting.com/circuits/kartodromo-lucas-guerrero/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1428 m, 14 corners
 - [Leganés](https://realkarting.com/circuits/leganes/): real circuit, Spain > Community of Madrid > Madrid > Leganés, 635 m, 15 corners
 - [San Sebastián de los Reyes](https://realkarting.com/circuits/san-sebastian-de-los-reyes/): real circuit, Spain > Community of Madrid > Madrid > San Sebastián de los Reyes, 528 m, 12 corners
+- [Tarragona](https://realkarting.com/circuits/karting-tarragona/): real circuit, Spain > Catalonia > Tarragona > Tarragona, 492 m, 13 corners — You can race here from version 1.6.21 onwards.
 
 ## Original circuits (fictional, exist only in the game)
 
