@@ -183,7 +183,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Genk](https://realkarting.com/circuits/genk/): real circuit, Belgium > Flanders > Limburg > Genk, 1360 m, 15 corners
 - [Circuito DR7](https://realkarting.com/circuits/circuito-dr7/): real circuit, Spain > Castile-La Mancha > Cuenca > Tarancón, 987 m, 13 corners
 - [Elche](https://realkarting.com/circuits/elche/): real circuit, Spain > Valencian Community > Alicante > Elche, 826 m, 10 corners
-- [San Javier](https://realkarting.com/circuits/san-javier/): real circuit, Spain > Region of Murcia > Murcia > San Javier, 760 m, 10 corners
+- [Go Karts Mar Menor](https://realkarting.com/circuits/go-karts-mar-menor/): real circuit, Spain > Region of Murcia > Murcia > San Javier, 760 m, 10 corners
 - [Circuito KR24 Conil](https://realkarting.com/circuits/circuito-kr24-conil/): real circuit, Spain > Andalusia > Cádiz > Conil de la Frontera, 1251 m, 14 corners
 - [Purchil](https://realkarting.com/circuits/purchil/): real circuit, Spain > Andalusia > Granada > Purchil, 508 m, 9 corners
 - [Salou](https://realkarting.com/circuits/salou/): real circuit, Spain > Catalonia > Tarragona > Salou, 777 m, 10 corners
