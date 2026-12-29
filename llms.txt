@@ -183,7 +183,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Conil de la Frontera](https://realkarting.com/circuits/conil-de-la-frontera/): real circuit, Spain > Andalusia > Cádiz > Conil de la Frontera, 1251 m, 14 corners
 - [Purchil](https://realkarting.com/circuits/purchil/): real circuit, Spain > Andalusia > Granada > Purchil, 508 m, 9 corners
 - [Salou](https://realkarting.com/circuits/salou/): real circuit, Spain > Catalonia > Tarragona > Salou, 777 m, 10 corners
-- [Soto de Dueñas](https://realkarting.com/circuits/soto-de-duenas/): real circuit, Spain > Principality of Asturias > Asturias > Parres, 603 m, 10 corners
+- [Karting Soto de Dueñas](https://realkarting.com/circuits/karting-soto-de-duenas/): real circuit, Spain > Principality of Asturias > Asturias > Parres, 603 m, 10 corners
 - [Olaberria](https://realkarting.com/circuits/olaberria/): real circuit, Spain > Basque Country > Gipuzkoa > Olaberria, 941 m, 12 corners
 - [Karting Cardedeu](https://realkarting.com/circuits/karting-cardedeu/): real circuit, Spain > Catalonia > Barcelona > Cardedeu, 664 m, 13 corners
 - [Sanxenxo](https://realkarting.com/circuits/sanxenxo/): real circuit, Spain > Galicia > Pontevedra > Sanxenxo, 798 m, 12 corners
