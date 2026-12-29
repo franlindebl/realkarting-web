@@ -148,7 +148,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito Internazionale di Busca](https://realkarting.com/circuits/circuito-internazionale-di-busca/): real circuit, Italy > Piedmont > Cuneo > Busca, 1600 m, 18 corners
 - [Alghero](https://realkarting.com/circuits/alghero/): real circuit, Italy > Sardinia > Sassari > Alghero, 1225 m, 15 corners
 - [Circuito del Sele](https://realkarting.com/circuits/circuito-del-sele/): real circuit, Italy > Campania > Salerno > Battipaglia, 1315 m, 12 corners
-- [Triscina](https://realkarting.com/circuits/triscina/): real circuit, Italy > Sicily > Trapani > Castelvetrano, 1250 m, 12 corners
+- [Circuito Internazionale Triscina](https://realkarting.com/circuits/circuito-internazionale-triscina/): real circuit, Italy > Sicily > Trapani > Castelvetrano, 1250 m, 12 corners
 - [Siena](https://realkarting.com/circuits/siena/): real circuit, Italy > Tuscany > Siena > Castelnuovo Berardenga, 1037 m, 7 corners
 - [Val Vibrata](https://realkarting.com/circuits/val-vibrata/): real circuit, Italy > Abruzzo > Teramo > Sant'Egidio alla Vibrata, 1285 m, 11 corners
 - [Castelletto di Branduzzo](https://realkarting.com/circuits/castelletto-di-branduzzo/): real circuit, Italy > Lombardy > Pavia > Castelletto di Branduzzo, 1256 m, 13 corners
@@ -179,7 +179,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito DR7](https://realkarting.com/circuits/circuito-dr7/): real circuit, Spain > Castile-La Mancha > Cuenca > Tarancón, 987 m, 13 corners
 - [Elche](https://realkarting.com/circuits/elche/): real circuit, Spain > Valencian Community > Alicante > Elche, 826 m, 10 corners
 - [San Javier](https://realkarting.com/circuits/san-javier/): real circuit, Spain > Region of Murcia > Murcia > San Javier, 760 m, 10 corners
-- [Conil de la Frontera](https://realkarting.com/circuits/conil-de-la-frontera/): real circuit, Spain > Andalusia > Cádiz > Conil de la Frontera, 1251 m, 14 corners
+- [Circuito KR24 Conil](https://realkarting.com/circuits/circuito-kr24-conil/): real circuit, Spain > Andalusia > Cádiz > Conil de la Frontera, 1251 m, 14 corners
 - [Purchil](https://realkarting.com/circuits/purchil/): real circuit, Spain > Andalusia > Granada > Purchil, 508 m, 9 corners
 - [Salou](https://realkarting.com/circuits/salou/): real circuit, Spain > Catalonia > Tarragona > Salou, 777 m, 10 corners
 - [Karting Soto de Dueñas](https://realkarting.com/circuits/karting-soto-de-duenas/): real circuit, Spain > Principality of Asturias > Asturias > Parres, 603 m, 10 corners
