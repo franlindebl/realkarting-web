@@ -182,8 +182,8 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Jesolo](https://realkarting.com/circuits/jesolo/): real circuit, Italy > Veneto > Venice > Jesolo, 1045 m, 13 corners
 - [Prokart Raceland](https://realkarting.com/circuits/prokart-raceland/): real circuit, Germany > Bavaria > Wackersdorf, 1190 m, 11 corners
 - [Gran Karting Club](https://realkarting.com/circuits/gran-karting-club/): real circuit, Spain > Canary Islands > Las Palmas > San Bartolomé de Tirajana, 960 m, 15 corners
-- [Arona](https://realkarting.com/circuits/arona/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 1200 m, 15 corners
-- [Arona · 2](https://realkarting.com/circuits/arona-2/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 981 m, 13 corners
+- [Karting Club Tenerife](https://realkarting.com/circuits/karting-club-tenerife/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 1200 m, 15 corners
+- [Karting Club Tenerife · 2](https://realkarting.com/circuits/karting-club-tenerife-2/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 981 m, 13 corners
 - [Kartódromo Internacional de Querétaro](https://realkarting.com/circuits/kartodromo-internacional-de-queretaro/): real circuit, Mexico > Querétaro > Huimilpan, 1400 m, 12 corners
 - [Cormeilles-en-Vexin](https://realkarting.com/circuits/cormeilles-en-vexin/): real circuit, France > Île-de-France > Val-d'Oise > Cormeilles-en-Vexin, 1123 m, 14 corners
 - [Vespasiano](https://realkarting.com/circuits/vespasiano/): real circuit, Brazil > Minas Gerais > Vespasiano, 1200 m, 10 corners
