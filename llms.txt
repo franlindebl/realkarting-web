@@ -60,9 +60,9 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 10
 - [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 7
 - [Kart circuits in France](https://realkarting.com/circuits/france/): Available 5
-- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 49 · Coming soon 1
+- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 49 · Coming soon 2
 - [Karting in Tenerife](https://realkarting.com/circuits/spain/tenerife/): Available 3 (Santa Cruz de Tenerife, Spain)
-- [Karting in Pontevedra](https://realkarting.com/circuits/spain/pontevedra/): Available 3 (Pontevedra, Spain)
+- [Karting in Pontevedra](https://realkarting.com/circuits/spain/pontevedra/): Available 3 · Coming soon 1 (Pontevedra, Spain)
 - [Karting in Las Palmas](https://realkarting.com/circuits/spain/las-palmas/): Available 4 (Las Palmas, Spain)
 - [Kart circuits in Tarragona](https://realkarting.com/circuits/spain/tarragona/): Available 3 · Coming soon 1 (Tarragona, Spain)
 - [Kart circuits in Barcelona](https://realkarting.com/circuits/spain/barcelona/): Available 4 (Barcelona, Spain)
@@ -268,6 +268,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Leganés](https://realkarting.com/circuits/leganes/): real circuit, Spain > Community of Madrid > Madrid > Leganés, 676 m, 15 corners
 - [San Sebastián de los Reyes](https://realkarting.com/circuits/san-sebastian-de-los-reyes/): real circuit, Spain > Community of Madrid > Madrid > San Sebastián de los Reyes, 528 m, 12 corners
 - [Tarraco Karting](https://realkarting.com/circuits/tarraco-karting/): real circuit, Spain > Catalonia > Tarragona > Tarragona, 525 m, 13 corners — You can race here from version 1.6.21 onwards.
+- [O Porriño · Recto](https://realkarting.com/circuits/o-porrino-recto/): real circuit, Spain > Galicia > Pontevedra > O Porriño, 822 m, 12 corners — You can race here from version 1.6.21 onwards.
 
 ## Original circuits (fictional, exist only in the game)
 
