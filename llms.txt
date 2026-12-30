@@ -83,7 +83,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 ## Kart Classes: Rental, Cadet, Junior, Senior, KZ, Superkart
 
 - [Kart classes](https://realkarting.com/karts/): Every kart class, from rental karts of about 8-12 hp to 95-100 hp Superkarts: age, engine, power and top speed of each, and how it drives in Real Karting.
-- [Kart classes explained: from rental karts to Superkarts](https://realkarting.com/karts/kart-classes-explained/): Compare Mini, Junior, Senior, KZ and Superkart by age, engine, power and gearbox. See how class rules vary by country and series.
+- [Kart racing classes and types of karts explained](https://realkarting.com/karts/kart-classes-explained/): The six types of kart in one table: rental, Mini, Junior, Senior, KZ and Superkart, with driver age, engine, horsepower, weight, gears and top speed.
 - [Rental kart (4T)](https://realkarting.com/karts/rental-kart/): A rental kart does about 60-80 km/h (40-50 mph) on a 270 or 390 cc Honda four-stroke of 8-12 hp. Weight, age limits, prices and how it drives in the game.
 - [Cadet kart (60 cc)](https://realkarting.com/karts/cadet-kart/): Cadet (Mini) karts are for ages 8-12: a 60 cc two-stroke of about 10 hp, 110 kg with the driver, no gears. Engines, speed, costs and the game.
 - [Junior kart (125 cc)](https://realkarting.com/karts/junior-kart/): Junior karts are for ages 12-14: a 125 cc two-stroke with no gears, 21-23 hp (Rotax, X30), 140-145 kg with the driver. Engines, licence and costs.
@@ -91,11 +91,11 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [KZ kart (125 cc, six gears)](https://realkarting.com/karts/kz-kart/): A KZ kart is a 125 cc two-stroke shifter: six gears, close to 50 hp, brakes on all four wheels, 170-175 kg and up to about 160-180 km/h (100-112 mph).
 - [Superkart (250 cc)](https://realkarting.com/karts/superkart/): A superkart is a 250 cc twin-cylinder gearbox kart with about 95-100 hp, a 218 kg minimum with driver and a top speed of around 225-250 km/h (140-155 mph).
 - [OK and OK-N karts: the FIA's direct-drive family](https://realkarting.com/karts/ok-and-ok-n-karts/): OK and OK-N are the FIA's 125 cc direct-drive classes: no clutch, push start, 150-155 kg with driver, OK-N about 35 hp. OK-Junior, ages and series.
-- [Rotax Max karts: from Micro MAX to DD2](https://realkarting.com/karts/rotax-max-karts/): Compare the 125 cc Rotax MAX engines by age and power, from Micro (9.5 hp) to the two-speed DD2 (34 hp). Learn how sealed engines work.
+- [Rotax Max karts: from Micro MAX to DD2](https://realkarting.com/karts/rotax-max-karts/): Every Rotax Max kart engine side by side: Micro, Mini, Junior, Senior and DD2. Horsepower, driver age, weight, top speed and what a new one costs.
 - [IAME X30 karts: X30 Junior, X30 Senior and the IAME ladder](https://realkarting.com/karts/iame-x30-karts/): IAME X30: a 125 cc direct-drive kart engine with clutch and starter, 21 hp in X30 Junior and 30 hp in X30 Senior. Weights, ages, series, X30 vs Rotax.
 - [Mini 60 kart engines: the 60 cc two-stroke and the alternatives](https://realkarting.com/karts/mini-60-karts/): Children's kart engines compared: Mini ROK 10 hp, IAME Mini Swift about 10 hp, Rotax Micro 9.5 hp and Mini 13 hp, Honda 4-strokes 4.8-5.8 hp.
 - [KZ vs KZ2: what changes between the two shifter karts](https://realkarting.com/karts/kz-vs-kz2-shifter-karts/): KZ and KZ2 share one 125 cc six-speed engine of close to 50 hp. KZ has free chassis and brakes (170 kg), KZ2 homologated ones (175 kg). Plus the Rotax DD2.
-- [Karting ages and licences: what age can you start?](https://realkarting.com/karts/karting-age-classes-licences/): Kart racing starts at 6 in some countries and at 8 in Mini; Junior 12-14, Senior from 14, KZ from 15. Ages by federation and the licence you need.
+- [Karting ages and licences: what age can you start?](https://realkarting.com/karts/karting-age-classes-licences/): How old do you have to be? Rental karts: often 13-16 or about 1.47 m tall. Racing: from 6 to 8. Karting age limits for the UK, US, Spain and more.
 - [How much does karting cost?](https://realkarting.com/karts/how-much-does-karting-cost/): Karting costs, rough 2026 examples: €12-26 a 10-minute rental session, £5,400-7,900 a new race kart (UK), £65-195 a club race, about €20,000+ a season.
 
 ## Kart Driving Guides: Technique Explained
@@ -118,14 +118,14 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [A kart racing game for Mac: keyboard, controller or steering wheel](https://realkarting.com/play/kart-racing-game-mac/): Real Karting is a free kart racing simulator for Mac: drive with the keyboard, a controller or a USB wheel and race online with iPhone and iPad players.
 - [A kart racing game for Android](https://realkarting.com/play/kart-racing-game-android/): Download Real Karting on Google Play. Race karts on real circuits, steer with your phone and play online. Android 8.0 or later, 64-bit.
 - [A kart racing game where your phone is the steering wheel](https://realkarting.com/play/phone-steering-wheel-racing-game/): Your phone as a kart's steering wheel: view from the seat, level horizon, pedals under your thumbs, kerbs you feel. Real Karting: free on iPhone and iPad.
-- [Online multiplayer kart racing with friends](https://realkarting.com/play/online-multiplayer-kart-racing/): Free online kart racing on iPhone, iPad and Mac: quick races, rooms with invite links, joining mid-race, real contacts and AI filling the grid. No account.
+- [Online multiplayer kart racing with friends](https://realkarting.com/play/online-multiplayer-kart-racing/): Free online kart racing on iPhone, iPad, Mac and Android: quick races, rooms with invite links, joining mid-race and AI filling the grid. No account.
 - [A free kart racing game with no ads](https://realkarting.com/play/free-kart-racing-game-no-ads/): Play Real Karting free with no ads and no account. The career, quick races and time trials work offline.
 - [The best kart racing games for mobile: arcade or simulator?](https://realkarting.com/play/best-kart-racing-games-mobile/): Seven kart racing games for phones compared: arcade or simulator, price model, ads, online and controls, and which one suits each kind of player.
 - [Kart racing without a connection](https://realkarting.com/play/play-kart-racing-offline/): What works offline in Real Karting and what to download before disconnecting.
 
 ## About and news
 
-- [About Real Karting: fact sheet and press kit](https://realkarting.com/about/): Facts, descriptions and press images for Real Karting, a free kart racing simulator for iPhone, iPad and Mac where your phone is the steering wheel.
+- [About Real Karting: fact sheet and press kit](https://realkarting.com/about/): Facts, descriptions and press images for Real Karting, a free kart simulator for iPhone, iPad, Mac and Android where your phone is the steering wheel.
 - [What's new in Real Karting](https://realkarting.com/news/): A dated list of what is new in Real Karting: app releases, new pages on the website and onboard videos, only things that are already public.
 
 ## Real circuits
