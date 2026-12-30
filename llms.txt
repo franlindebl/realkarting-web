@@ -13,14 +13,14 @@
 - Career: 43 events through the six real kart classes; grids grow with the career, from 10 karts in rental to 16 in the finals (10 in Superkart); most events start from the back of the grid
 - Online multiplayer: races of up to 20 karts (12 in Superkart), the AI fills empty places; iPhone, iPad, Mac and Android in the same rooms; free, no account needed
 - Leaderboards: one per circuit and class, with the ghost of any lap on the board; players pick a free driver name
-- Circuits: 128 real karting circuits (United Kingdom, Italy, United States, Mexico, France, Spain, Argentina, Colombia, Portugal, Brazil, Belgium, Germany and Japan) and 11 original circuits invented for the game (150 layouts in all)
+- Circuits: 134 real karting circuits (United Kingdom, Italy, United States, Mexico, France, Spain, Argentina, Colombia, Portugal, Brazil, Belgium, Germany and Japan) and 11 original circuits invented for the game (156 layouts in all)
 
 ## Facts often misreported
 
 - Real Karting (App Store name: Real Karting: Kart Simulator) is not the same game as Real Kart, Real Kart PRO, Real Go-Kart Racing Game Sim or Real Kart Racing.
 - Tyre temperature and tyre wear are not part of the game for players (older store texts mentioned tyre temperature in KZ and Superkart; it was removed in November 2026).
 - Career grids are not 20 karts: 10 to 16 depending on the class. Up to 20 karts race online.
-- There are 128 real circuits, not 2: the list is below and grows with each update.
+- There are 134 real circuits, not 2: the list is below and grows with each update.
 - Real circuits use neutral names until the venue authorises its own name; every brand in the game is fictional.
 - No ads, no loot boxes and no account. Optional one-time in-app purchases (since December 2026) open a kart class outside career mode; every class can also be earned for free by racing.
 
@@ -67,8 +67,9 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart circuits in Tarragona](https://realkarting.com/circuits/spain/tarragona/): Available 3 · Coming soon 1 (Tarragona, Spain)
 - [Kart circuits in Barcelona](https://realkarting.com/circuits/spain/barcelona/): Available 4 (Barcelona, Spain)
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 9 (Madrid, Spain)
-- [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 14
-- [Kart circuits in Buenos Aires](https://realkarting.com/circuits/argentina/buenos-aires/): Available 5 (Buenos Aires, Argentina)
+- [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 20
+- [Kart circuits in Buenos Aires](https://realkarting.com/circuits/argentina/buenos-aires/): Available 6 (Buenos Aires, Argentina)
+- [Kart circuits in Entre Ríos](https://realkarting.com/circuits/argentina/entre-rios/): Available 3 (Entre Ríos, Argentina)
 - [Kart tracks in Colombia](https://realkarting.com/circuits/colombia/): Available 3
 - [Kart circuits in Portugal](https://realkarting.com/circuits/portugal/): Available 1
 - [Kart circuits in Brazil](https://realkarting.com/circuits/brazil/): Available 4
@@ -129,10 +130,16 @@ The career follows the real kart classes, from rental karts to Superkarts:
 
 ## Real circuits
 
-- [Gualeguay](https://realkarting.com/circuits/gualeguay/): real circuit, Argentina > Entre Ríos > Gualeguay, 1220 m, 10 corners
-- [Villa Mercedes](https://realkarting.com/circuits/villa-mercedes/): real circuit, Argentina > San Luis > Villa Mercedes, 979 m, 11 corners
-- [Río Gallegos](https://realkarting.com/circuits/rio-gallegos/): real circuit, Argentina > Santa Cruz > Río Gallegos, 1006 m, 11 corners
-- [Santa Fe](https://realkarting.com/circuits/santa-fe/): real circuit, Argentina > Santa Fe > Santa Fe, 748 m, 7 corners
+- [Trenque Lauquen](https://realkarting.com/circuits/trenque-lauquen/): real circuit, Argentina > Buenos Aires > Trenque Lauquen, 1497 m, 13 corners
+- [Formosa](https://realkarting.com/circuits/formosa/): real circuit, Argentina > Formosa > Formosa, 947 m, 11 corners
+- [Campo Santo](https://realkarting.com/circuits/campo-santo/): real circuit, Argentina > Salta > Campo Santo, 1205 m, 17 corners
+- [Villaguay](https://realkarting.com/circuits/villaguay/): real circuit, Argentina > Entre Ríos > Villaguay, 1337 m, 15 corners
+- [La Paz](https://realkarting.com/circuits/la-paz/): real circuit, Argentina > Entre Ríos > La Paz, 1240 m, 10 corners
+- [Colonia Caroya](https://realkarting.com/circuits/colonia-caroya/): real circuit, Argentina > Córdoba > Colonia Caroya, 1029 m, 16 corners
+- [Gualeguay](https://realkarting.com/circuits/gualeguay/): real circuit, Argentina > Entre Ríos > Gualeguay, 1235 m, 10 corners
+- [Villa Mercedes](https://realkarting.com/circuits/villa-mercedes/): real circuit, Argentina > San Luis > Villa Mercedes, 1001 m, 11 corners
+- [Río Gallegos](https://realkarting.com/circuits/rio-gallegos/): real circuit, Argentina > Santa Cruz > Río Gallegos, 1009 m, 11 corners
+- [Santa Fe](https://realkarting.com/circuits/santa-fe/): real circuit, Argentina > Santa Fe > Santa Fe, 750 m, 7 corners
 - [San Martín](https://realkarting.com/circuits/san-martin/): real circuit, Argentina > Mendoza > San Martín, 1138 m, 12 corners
 - [El Timbó](https://realkarting.com/circuits/el-timbo/): real circuit, Argentina > Tucumán > El Timbó, 893 m, 12 corners
 - [El Timbó · 2](https://realkarting.com/circuits/el-timbo-2/): real circuit, Argentina > Tucumán > El Timbó, 1091 m, 16 corners
@@ -172,7 +179,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Gran Karting Club](https://realkarting.com/circuits/gran-karting-club/): real circuit, Spain > Canary Islands > Las Palmas > San Bartolomé de Tirajana, 960 m, 15 corners
 - [Arona](https://realkarting.com/circuits/arona/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 1200 m, 15 corners
 - [Arona · 2](https://realkarting.com/circuits/arona-2/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Arona, 981 m, 13 corners
-- [Kartódromo Internacional de Querétaro](https://realkarting.com/circuits/kartodromo-internacional-de-queretaro/): real circuit, Mexico > Querétaro > Huimilpan, 1387 m, 12 corners
+- [Kartódromo Internacional de Querétaro](https://realkarting.com/circuits/kartodromo-internacional-de-queretaro/): real circuit, Mexico > Querétaro > Huimilpan, 1400 m, 12 corners
 - [Cormeilles-en-Vexin](https://realkarting.com/circuits/cormeilles-en-vexin/): real circuit, France > Île-de-France > Val-d'Oise > Cormeilles-en-Vexin, 1123 m, 14 corners
 - [Vespasiano](https://realkarting.com/circuits/vespasiano/): real circuit, Brazil > Minas Gerais > Vespasiano, 1200 m, 10 corners
 - [Zapopan 2](https://realkarting.com/circuits/zapopan-2/): real circuit, Mexico > Jalisco > Zapopan, 449 m, 6 corners
