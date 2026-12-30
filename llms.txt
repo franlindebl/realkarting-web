@@ -153,7 +153,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Santa Maria del Molise](https://realkarting.com/circuits/santa-maria-del-molise/): real circuit, Italy > Molise > Isernia > Santa Maria del Molise, 704 m, 9 corners
 - [La Esperanza](https://realkarting.com/circuits/la-esperanza/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > La Laguna, 435 m, 6 corners
 - [Valga](https://realkarting.com/circuits/valga/): real circuit, Spain > Galicia > Pontevedra > Valga, 780 m, 14 corners
-- [Tordesillas](https://realkarting.com/circuits/tordesillas/): real circuit, Spain > Castile and León > Valladolid > Tordesillas, 1205 m, 14 corners
+- [Karting Tordesillas](https://realkarting.com/circuits/karting-tordesillas/): real circuit, Spain > Castile and León > Valladolid > Tordesillas, 1205 m, 14 corners
 - [Ispica](https://realkarting.com/circuits/ispica/): real circuit, Italy > Sicily > Ragusa > Ispica, 1000 m, 11 corners
 - [Roccanova](https://realkarting.com/circuits/roccanova/): real circuit, Italy > Basilicata > Potenza > Roccanova, 722 m, 8 corners
 - [Precenicco](https://realkarting.com/circuits/precenicco/): real circuit, Italy > Friuli-Venezia Giulia > Udine > Precenicco, 1184 m, 12 corners
