@@ -165,7 +165,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Precenicco](https://realkarting.com/circuits/precenicco/): real circuit, Italy > Friuli-Venezia Giulia > Udine > Precenicco, 1184 m, 12 corners
 - [Ronco Scrivia](https://realkarting.com/circuits/ronco-scrivia/): real circuit, Italy > Liguria > Genoa > Ronco Scrivia, 504 m, 9 corners
 - [Pista Salentina](https://realkarting.com/circuits/ugento/): real circuit, Italy > Apulia > Lecce > Ugento, 1380 m, 13 corners
-- [Sestu](https://realkarting.com/circuits/sestu/): real circuit, Italy > Sardinia > Cagliari > Sestu, 850 m, 7 corners
+- [Sestugo](https://realkarting.com/circuits/sestu/): real circuit, Italy > Sardinia > Cagliari > Sestu, 850 m, 7 corners
 - [Trevi](https://realkarting.com/circuits/trevi/): real circuit, Italy > Umbria > Perugia > Trevi, 900 m, 8 corners
 - [Pista Sunday Club Talao](https://realkarting.com/circuits/pista-sunday-club-talao/): real circuit, Italy > Calabria > Cosenza > Santa Domenica Talao, 730 m, 9 corners
 - [Villafranca de Córdoba](https://realkarting.com/circuits/villafranca-de-cordoba/): real circuit, Spain > Andalusia > Córdoba > Villafranca de Córdoba, 1121 m, 18 corners
