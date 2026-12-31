@@ -141,7 +141,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Santiago del Estero](https://realkarting.com/circuits/santiago-del-estero/): real circuit, Argentina > Santiago del Estero > Santiago del Estero, 1034 m, 12 corners
 - [Comodoro Rivadavia](https://realkarting.com/circuits/comodoro-rivadavia/): real circuit, Argentina > Chubut > Comodoro Rivadavia, 1065 m, 15 corners
 - [Centenario](https://realkarting.com/circuits/centenario/): real circuit, Argentina > Neuquén > Centenario, 900 m, 11 corners
-- [Trenque Lauquen](https://realkarting.com/circuits/trenque-lauquen/): real circuit, Argentina > Buenos Aires > Trenque Lauquen, 1497 m, 13 corners
+- [Kartódromo Ciudad de Trenque Lauquen](https://realkarting.com/circuits/trenque-lauquen/): real circuit, Argentina > Buenos Aires > Trenque Lauquen, 1497 m, 13 corners
 - [Formosa](https://realkarting.com/circuits/formosa/): real circuit, Argentina > Formosa > Formosa, 947 m, 11 corners
 - [Campo Santo](https://realkarting.com/circuits/campo-santo/): real circuit, Argentina > Salta > Campo Santo, 1205 m, 17 corners
 - [Villaguay](https://realkarting.com/circuits/villaguay/): real circuit, Argentina > Entre Ríos > Villaguay, 1337 m, 15 corners
@@ -164,7 +164,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Roccanova](https://realkarting.com/circuits/roccanova/): real circuit, Italy > Basilicata > Potenza > Roccanova, 722 m, 8 corners
 - [Precenicco](https://realkarting.com/circuits/precenicco/): real circuit, Italy > Friuli-Venezia Giulia > Udine > Precenicco, 1184 m, 12 corners
 - [Ronco Scrivia](https://realkarting.com/circuits/ronco-scrivia/): real circuit, Italy > Liguria > Genoa > Ronco Scrivia, 504 m, 9 corners
-- [Ugento](https://realkarting.com/circuits/ugento/): real circuit, Italy > Apulia > Lecce > Ugento, 1380 m, 13 corners
+- [Pista Salentina](https://realkarting.com/circuits/ugento/): real circuit, Italy > Apulia > Lecce > Ugento, 1380 m, 13 corners
 - [Sestu](https://realkarting.com/circuits/sestu/): real circuit, Italy > Sardinia > Cagliari > Sestu, 850 m, 7 corners
 - [Trevi](https://realkarting.com/circuits/trevi/): real circuit, Italy > Umbria > Perugia > Trevi, 900 m, 8 corners
 - [Pista Sunday Club Talao](https://realkarting.com/circuits/pista-sunday-club-talao/): real circuit, Italy > Calabria > Cosenza > Santa Domenica Talao, 730 m, 9 corners
