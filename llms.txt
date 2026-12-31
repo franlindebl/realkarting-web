@@ -175,7 +175,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Circuito del Sele](https://realkarting.com/circuits/circuito-del-sele/): real circuit, Italy > Campania > Salerno > Battipaglia, 1315 m, 12 corners
 - [Circuito Internazionale Triscina](https://realkarting.com/circuits/circuito-internazionale-triscina/): real circuit, Italy > Sicily > Trapani > Castelvetrano, 1250 m, 12 corners
 - [Siena](https://realkarting.com/circuits/siena/): real circuit, Italy > Tuscany > Siena > Castelnuovo Berardenga, 1037 m, 7 corners
-- [Val Vibrata](https://realkarting.com/circuits/val-vibrata/): real circuit, Italy > Abruzzo > Teramo > Sant'Egidio alla Vibrata, 1285 m, 11 corners
+- [Kartodromo Val Vibrata](https://realkarting.com/circuits/val-vibrata/): real circuit, Italy > Abruzzo > Teramo > Sant'Egidio alla Vibrata, 1285 m, 11 corners
 - [Castelletto di Branduzzo](https://realkarting.com/circuits/castelletto-di-branduzzo/): real circuit, Italy > Lombardy > Pavia > Castelletto di Branduzzo, 1256 m, 13 corners
 - [Sunchales](https://realkarting.com/circuits/sunchales/): real circuit, Argentina > Santa Fe > Sunchales, 988 m, 9 corners
 - [Santiago](https://realkarting.com/circuits/santiago/): real circuit, Mexico > Nuevo León > Santiago, 1052 m, 13 corners
