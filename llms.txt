@@ -8,19 +8,19 @@
 - Price: Real Karting is free to download and play, with no ads, no loot boxes and nothing to buy to win: everyone races the same kart, and the best driver wins. Every kart is earned for free in the career, or you can buy one to drive it straight away in the other modes.
 - Languages: 17 (English, Spanish, French, German, Portuguese, Italian, Turkish, Polish, Indonesian, Dutch, Vietnamese, Russian, Ukrainian, Japanese, Korean, Chinese (Simplified), Chinese (Traditional))
 - Developer: Fran Linde Blázquez, independent developer in Spain
-- Current version: 1.6.20
+- Current version: 1.6.21
 - First released: 2026-11-22
 - Career: 43 events through the six real kart classes; grids grow with the career, from 10 karts in rental to 16 in the finals (10 in Superkart); most events start from the back of the grid
 - Online multiplayer: races of up to 20 karts (12 in Superkart), the AI fills empty places; iPhone, iPad, Mac and Android in the same rooms; free, no account needed
 - Leaderboards: one per circuit and class, with the ghost of any lap on the board; players pick a free driver name
-- Circuits: 145 real karting circuits (United Kingdom, Italy, United States, Mexico, France, Spain, Argentina, Colombia, Portugal, Brazil, Belgium, Germany and Japan) and 11 original circuits invented for the game (167 layouts in all)
+- Circuits: 147 real karting circuits (United Kingdom, Italy, United States, Mexico, France, Spain, Argentina, Colombia, Portugal, Brazil, Belgium, Germany and Japan) and 11 original circuits invented for the game (169 layouts in all)
 
 ## Facts often misreported
 
 - Real Karting (App Store name: Real Karting: Kart Simulator) is not the same game as Real Kart, Real Kart PRO, Real Go-Kart Racing Game Sim or Real Kart Racing.
 - Tyre temperature and tyre wear are not part of the game for players (older store texts mentioned tyre temperature in KZ and Superkart; it was removed in November 2026).
 - Career grids are not 20 karts: 10 to 16 depending on the class. Up to 20 karts race online.
-- There are 145 real circuits, not 2: the list is below and grows with each update.
+- There are 147 real circuits, not 2: the list is below and grows with each update.
 - Real circuits use neutral names until the venue authorises its own name; every brand in the game is fictional.
 - No ads, no loot boxes and no account. Optional one-time in-app purchases (since December 2026) open a kart class outside career mode; every class can also be earned for free by racing.
 
@@ -60,11 +60,11 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 10
 - [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 7
 - [Kart circuits in France](https://realkarting.com/circuits/france/): Available 5
-- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 49 · Coming soon 2
+- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 51
 - [Karting in Tenerife](https://realkarting.com/circuits/spain/tenerife/): Available 3 (Santa Cruz de Tenerife, Spain)
-- [Karting in Pontevedra](https://realkarting.com/circuits/spain/pontevedra/): Available 3 · Coming soon 1 (Pontevedra, Spain)
+- [Kart circuits in Tarragona](https://realkarting.com/circuits/spain/tarragona/): Available 4 (Tarragona, Spain)
+- [Karting in Pontevedra](https://realkarting.com/circuits/spain/pontevedra/): Available 4 (Pontevedra, Spain)
 - [Karting in Las Palmas](https://realkarting.com/circuits/spain/las-palmas/): Available 4 (Las Palmas, Spain)
-- [Kart circuits in Tarragona](https://realkarting.com/circuits/spain/tarragona/): Available 3 · Coming soon 1 (Tarragona, Spain)
 - [Kart circuits in Barcelona](https://realkarting.com/circuits/spain/barcelona/): Available 4 (Barcelona, Spain)
 - [Kart circuits in Madrid](https://realkarting.com/circuits/spain/madrid/): Available 9 (Madrid, Spain)
 - [Kart circuits in Argentina](https://realkarting.com/circuits/argentina/): Available 23
@@ -158,6 +158,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Ala](https://realkarting.com/circuits/ala/): real circuit, Italy > Trentino-Alto Adige > Trento > Ala, 1110 m, 13 corners
 - [Santa Maria del Molise](https://realkarting.com/circuits/santa-maria-del-molise/): real circuit, Italy > Molise > Isernia > Santa Maria del Molise, 704 m, 9 corners
 - [La Esperanza](https://realkarting.com/circuits/la-esperanza/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > La Laguna, 435 m, 6 corners
+- [Tarraco Karting](https://realkarting.com/circuits/tarraco-karting/): real circuit, Spain > Catalonia > Tarragona > Tarragona, 525 m, 13 corners
 - [Valga](https://realkarting.com/circuits/valga/): real circuit, Spain > Galicia > Pontevedra > Valga, 780 m, 14 corners
 - [Karting Tordesillas](https://realkarting.com/circuits/karting-tordesillas/): real circuit, Spain > Castile and León > Valladolid > Tordesillas, 1205 m, 14 corners
 - [Ispica](https://realkarting.com/circuits/ispica/): real circuit, Italy > Sicily > Ragusa > Ispica, 1000 m, 11 corners
@@ -211,6 +212,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Olaberria](https://realkarting.com/circuits/olaberria/): real circuit, Spain > Basque Country > Gipuzkoa > Olaberria, 941 m, 12 corners
 - [Karting Cardedeu](https://realkarting.com/circuits/karting-cardedeu/): real circuit, Spain > Catalonia > Barcelona > Cardedeu, 664 m, 13 corners
 - [Sanxenxo](https://realkarting.com/circuits/sanxenxo/): real circuit, Spain > Galicia > Pontevedra > Sanxenxo, 798 m, 12 corners
+- [O Porriño · Recto](https://realkarting.com/circuits/o-porrino-recto/): real circuit, Spain > Galicia > Pontevedra > O Porriño, 822 m, 12 corners
 - [O Porriño](https://realkarting.com/circuits/o-porrino/): real circuit, Spain > Galicia > Pontevedra > O Porriño, 850 m, 15 corners
 - [Karting Castellolí](https://realkarting.com/circuits/karting-castelloli/): real circuit, Spain > Catalonia > Barcelona > Castellolí, 967 m, 14 corners
 - [Oliva](https://realkarting.com/circuits/oliva/): real circuit, Spain > Valencian Community > Valencia > Oliva, 932 m, 9 corners
@@ -275,8 +277,6 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kartódromo Lucas Guerrero](https://realkarting.com/circuits/kartodromo-lucas-guerrero/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1428 m, 14 corners
 - [Leganés](https://realkarting.com/circuits/leganes/): real circuit, Spain > Community of Madrid > Madrid > Leganés, 676 m, 15 corners
 - [San Sebastián de los Reyes](https://realkarting.com/circuits/san-sebastian-de-los-reyes/): real circuit, Spain > Community of Madrid > Madrid > San Sebastián de los Reyes, 528 m, 12 corners
-- [Tarraco Karting](https://realkarting.com/circuits/tarraco-karting/): real circuit, Spain > Catalonia > Tarragona > Tarragona, 525 m, 13 corners — You can race here from version 1.6.21 onwards.
-- [O Porriño · Recto](https://realkarting.com/circuits/o-porrino-recto/): real circuit, Spain > Galicia > Pontevedra > O Porriño, 822 m, 12 corners — You can race here from version 1.6.21 onwards.
 
 ## Original circuits (fictional, exist only in the game)
 
