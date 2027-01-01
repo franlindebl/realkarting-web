@@ -79,8 +79,9 @@ if (code === L) a.setAttribute('aria-current', 'true');
 a.addEventListener('click', () => { try { localStorage.setItem('rk-lang', code); } catch (e) { /* private window */ } a.href = '?' + q + location.hash; });
 langs.append(a);
 }
-const openGame = (path) => $('open').addEventListener('click', (e) => {
+const openGame = (where) => $('open').addEventListener('click', (e) => {
 e.preventDefault();
+const path = typeof where === 'function' ? where() : where;
 location.href = /Android/i.test(navigator.userAgent) ? 'intent://' + path + '#Intent;scheme=realkarting;package=' + D.p + ';end' : 'realkarting://' + path;
 });
 async function ask(url) {
