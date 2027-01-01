@@ -133,7 +133,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Leiria](https://realkarting.com/circuits/leiria/): real circuit, Portugal > Centro > Leiria > Leiria, 1008 m, 11 corners
 - [Portimão](https://realkarting.com/circuits/portimao/): real circuit, Portugal > Algarve > Faro > Portimão, 1531 m, 14 corners
 - [Matosinhos](https://realkarting.com/circuits/matosinhos/): real circuit, Portugal > Norte > Porto > Matosinhos, 832 m, 13 corners
-- [Évora](https://realkarting.com/circuits/evora/): real circuit, Portugal > Alentejo > Évora > Évora, 886 m, 11 corners
+- [Kartódromo de Évora](https://realkarting.com/circuits/evora/): real circuit, Portugal > Alentejo > Évora > Évora, 886 m, 11 corners
 - [Castelo Branco](https://realkarting.com/circuits/castelo-branco/): real circuit, Portugal > Centro > Castelo Branco > Castelo Branco, 1198 m, 14 corners
 - [Bombarral](https://realkarting.com/circuits/bombarral/): real circuit, Portugal > Centro > Leiria > Bombarral, 1096 m, 10 corners
 - [Kartódromo Internacional de Palmela](https://realkarting.com/circuits/kartodromo-internacional-de-palmela/): real circuit, Portugal > Lisbon metropolitan area > Setúbal > Palmela, 1270 m, 17 corners
