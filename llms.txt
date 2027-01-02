@@ -60,8 +60,8 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kart tracks in the United States](https://realkarting.com/circuits/united-states/): Available 10
 - [Kart circuits in Mexico](https://realkarting.com/circuits/mexico/): Available 7
 - [Kart circuits in France](https://realkarting.com/circuits/france/): Available 5
-- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 51
-- [Karting in Tenerife](https://realkarting.com/circuits/spain/tenerife/): Available 3 (Santa Cruz de Tenerife, Spain)
+- [Kart circuits in Spain](https://realkarting.com/circuits/spain/): Available 51 · Coming soon 1
+- [Karting in Tenerife](https://realkarting.com/circuits/spain/tenerife/): Available 3 · Coming soon 1 (Santa Cruz de Tenerife, Spain)
 - [Kart circuits in Tarragona](https://realkarting.com/circuits/spain/tarragona/): Available 4 (Tarragona, Spain)
 - [Karting in Pontevedra](https://realkarting.com/circuits/spain/pontevedra/): Available 4 (Pontevedra, Spain)
 - [Karting in Las Palmas](https://realkarting.com/circuits/spain/las-palmas/): Available 4 (Las Palmas, Spain)
@@ -277,6 +277,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Kartódromo Lucas Guerrero](https://realkarting.com/circuits/kartodromo-lucas-guerrero/): real circuit, Spain > Valencian Community > Valencia > Chiva, 1428 m, 14 corners
 - [Leganés](https://realkarting.com/circuits/leganes/): real circuit, Spain > Community of Madrid > Madrid > Leganés, 676 m, 15 corners
 - [San Sebastián de los Reyes](https://realkarting.com/circuits/san-sebastian-de-los-reyes/): real circuit, Spain > Community of Madrid > Madrid > San Sebastián de los Reyes, 528 m, 12 corners
+- [Adeje](https://realkarting.com/circuits/adeje/): real circuit, Spain > Canary Islands > Santa Cruz de Tenerife > Adeje, 857 m, 8 corners — You can race here from version 1.6.22 onwards.
 
 ## Original circuits (fictional, exist only in the game)
 
