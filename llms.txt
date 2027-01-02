@@ -152,8 +152,8 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Río Gallegos](https://realkarting.com/circuits/rio-gallegos/): real circuit, Argentina > Santa Cruz > Río Gallegos, 1009 m, 11 corners
 - [Kartódromo Betty de Colcerniani](https://realkarting.com/circuits/kartodromo-betty-de-colcerniani/): real circuit, Argentina > Santa Fe > Santa Fe, 750 m, 7 corners
 - [San Martín](https://realkarting.com/circuits/san-martin/): real circuit, Argentina > Mendoza > San Martín, 1138 m, 12 corners
-- [El Timbó](https://realkarting.com/circuits/el-timbo/): real circuit, Argentina > Tucumán > El Timbó, 893 m, 12 corners
-- [El Timbó · 2](https://realkarting.com/circuits/el-timbo-2/): real circuit, Argentina > Tucumán > El Timbó, 1091 m, 16 corners
+- [Kartódromo El Timbó](https://realkarting.com/circuits/el-timbo/): real circuit, Argentina > Tucumán > El Timbó, 893 m, 12 corners
+- [Kartódromo El Timbó · 2](https://realkarting.com/circuits/el-timbo-2/): real circuit, Argentina > Tucumán > El Timbó, 1091 m, 16 corners
 - [Circuito di Pomposa](https://realkarting.com/circuits/circuito-di-pomposa/): real circuit, Italy > Emilia-Romagna > Ferrara > Comacchio, 1210 m, 14 corners
 - [Ala](https://realkarting.com/circuits/ala/): real circuit, Italy > Trentino-Alto Adige > Trento > Ala, 1110 m, 13 corners
 - [Santa Maria del Molise](https://realkarting.com/circuits/santa-maria-del-molise/): real circuit, Italy > Molise > Isernia > Santa Maria del Molise, 704 m, 9 corners
