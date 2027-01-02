@@ -137,7 +137,7 @@ The career follows the real kart classes, from rental karts to Superkarts:
 - [Castelo Branco](https://realkarting.com/circuits/castelo-branco/): real circuit, Portugal > Centro > Castelo Branco > Castelo Branco, 1198 m, 14 corners
 - [Bombarral](https://realkarting.com/circuits/bombarral/): real circuit, Portugal > Centro > Leiria > Bombarral, 1096 m, 10 corners
 - [Kartódromo Internacional de Palmela](https://realkarting.com/circuits/kartodromo-internacional-de-palmela/): real circuit, Portugal > Lisbon metropolitan area > Setúbal > Palmela, 1270 m, 17 corners
-- [Baltar](https://realkarting.com/circuits/baltar/): real circuit, Portugal > Norte > Porto > Baltar, 1020 m, 11 corners
+- [Kartódromo de Baltar](https://realkarting.com/circuits/baltar/): real circuit, Portugal > Norte > Porto > Baltar, 1020 m, 11 corners
 - [Santiago del Estero](https://realkarting.com/circuits/santiago-del-estero/): real circuit, Argentina > Santiago del Estero > Santiago del Estero, 1034 m, 12 corners
 - [Comodoro Rivadavia](https://realkarting.com/circuits/comodoro-rivadavia/): real circuit, Argentina > Chubut > Comodoro Rivadavia, 1065 m, 15 corners
 - [Centenario](https://realkarting.com/circuits/centenario/): real circuit, Argentina > Neuquén > Centenario, 900 m, 11 corners
